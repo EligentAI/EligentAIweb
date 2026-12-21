@@ -1,9 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Send, CheckCircle, Loader2, Clock, MessageSquare, Calendar } from "lucide-react";
 import { useLanguage } from "@/lib/language-provider";
+import { serviceGroups } from "@/lib/services";
 
 const CALENDLY_URL = "https://calendly.com/shadabkhaantab/30min";
 const WEB3FORMS_KEY = "ea1957d7-34f0-4f27-8052-3b7f1d637fe9";
@@ -16,15 +17,13 @@ const nextSteps = [
   { number: "03", text: "We send a proposal", sub: "Clear scope, timeline & delivery plan" },
 ];
 
+const services = serviceGroups.flatMap((group) => group.services);
 const projectTypes = [
   "Not sure yet",
   "WhatsApp AI Receptionist",
-  "Customer Support AI",
-  "AI Chatbot / Copilot",
-  "Data Dashboard / Analytics",
   "Multi-Agent System",
-  "Automation / Workflow",
   "Custom App with AI",
+  ...services.map((service) => service.projectType),
 ];
 
 const budgetOptions = [
@@ -57,6 +56,14 @@ export default function Contact() {
     message: "",
   });
   const [status, setStatus] = useState<Status>("idle");
+
+  useEffect(() => {
+    const id = new URLSearchParams(window.location.search).get("service");
+    const service = services.find((item) => item.id === id);
+    if (service) {
+      setForm((prev) => ({ ...prev, projectType: service.projectType }));
+    }
+  }, []);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -195,7 +202,7 @@ export default function Contact() {
           </motion.div>
 
           {/* ── Right: Form ── */}
-          <motion.div initial={{ opacity: 0, x: 32 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7, delay: 0.1, ease: [0.25, 0.46, 0.45, 0.94] }}>
+          <motion.div id="project-enquiry" className="min-w-0 scroll-mt-24" initial={{ opacity: 0, x: 32 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7, delay: 0.1, ease: [0.25, 0.46, 0.45, 0.94] }}>
             <div className="glass-card rounded-3xl p-8">
 
               {status === "success" ? (

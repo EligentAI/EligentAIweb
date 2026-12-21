@@ -37,6 +37,7 @@ export const translations: Record<Locale, Record<string, any>> = {
     services: {
       sectionLabel: "What We Build",
       title: "AI Services & Systems We Build",
+      viewAll: "View all services, including websites, mobile apps and marketing",
       sub: "AI agent development, automation, AI receptionist, and intelligent systems that connect AI reasoning with real business data — engineered by Eligent AI.",
       learnMore: "Learn more",
       items: [
@@ -363,6 +364,7 @@ export const translations: Record<Locale, Record<string, any>> = {
     services: {
       sectionLabel: "Lo Que Construimos",
       title: "Sistemas de IA que Construimos",
+      viewAll: "Ver todos los servicios, incluidas las páginas web, las apps móviles y el marketing",
       sub: "Ingeniería enfocada en sistemas inteligentes que conectan el razonamiento de IA con datos empresariales reales.",
       learnMore: "Saber más",
       items: [
@@ -678,6 +680,7 @@ export const translations: Record<Locale, Record<string, any>> = {
     services: {
       sectionLabel: "Ce que Nous Construisons",
       title: "Systèmes IA que Nous Construisons",
+      viewAll: "Voir tous les services, y compris les sites web, les applications mobiles et le marketing",
       sub: "Ingénierie ciblée sur des systèmes intelligents qui connectent le raisonnement IA aux données métier réelles.",
       learnMore: "En savoir plus",
       items: [

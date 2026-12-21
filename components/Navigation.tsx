@@ -25,7 +25,7 @@ export default function Navigation() {
 
   const navLinks = [
     { label: t.nav.home, href: "#home" },
-    { label: t.nav.services, href: "#services" },
+    { label: t.nav.services, href: "/services", route: true as const },
     { label: t.nav.work, href: "/work", route: true as const },
     { label: t.nav.caseStudies, href: "#case-studies" },
     { label: t.nav.technology, href: "#technology" },

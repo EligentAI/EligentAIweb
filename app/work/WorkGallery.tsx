@@ -29,7 +29,7 @@ export default function WorkGallery({ clients, demos }: { clients: ReactNode; de
       {filter !== "AI demos" && clients}
       {filter !== "Client projects" && (
         <div className={filter === "All work" ? "mt-14 border-t border-[var(--color-border)] pt-12" : ""}>
-          <h2 className="mb-7 font-syne text-3xl font-bold tracking-tight sm:text-4xl">Live AI demos</h2>
+          <h2 id="ai-demos" className="mb-7 scroll-mt-24 font-syne text-3xl font-bold tracking-tight sm:text-4xl">Live AI demos</h2>
           {demos}
         </div>
       )}

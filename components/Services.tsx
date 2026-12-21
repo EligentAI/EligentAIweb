@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { BarChart3, Bot, MessageSquare, Workflow, Brain } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, BarChart3, Bot, MessageSquare, Workflow, Brain } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { useLanguage } from "@/lib/language-provider";
 
@@ -41,6 +42,9 @@ export default function Services() {
             {t.services.title}
           </h2>
           <p className="text-[16px] leading-relaxed" style={{ color: "var(--color-text-secondary)" }}>{t.services.sub}</p>
+          <Link href="/services" className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-mint-text)] hover:underline hover:underline-offset-4">
+            {t.services.viewAll} <ArrowRight size={16} />
+          </Link>
         </motion.div>
 
         <motion.div variants={container} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }}
