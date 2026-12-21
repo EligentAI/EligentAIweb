@@ -7,7 +7,7 @@ const campaigns = [
   {
     goal: "Bookings",
     steps: [
-      ["Local search", "Someone searches for a salon nearby. Your Google Business Profile shows your services, hours and booking link."],
+      ["Local search", "Someone searches for “hair salon in Gomti Nagar”. Your Google Business Profile shows your services, hours and booking link."],
       ["Appointment request", "They choose a treatment and request a time on a mobile booking page."],
       ["Confirmation", "Your team confirms the slot and sends a WhatsApp reminder to customers who opt in."],
     ],
@@ -16,7 +16,7 @@ const campaigns = [
   {
     goal: "Quote requests",
     steps: [
-      ["Google Ads", "An office manager searching for a commercial cleaning company sees an ad for their area."],
+      ["Google Ads", "An office manager in Hazratganj searches for a commercial cleaning company. Your ad runs in the areas your team covers."],
       ["Quote form", "A dedicated page asks for the office location, floor area and cleaning schedule."],
       ["Sales follow-up", "An AI assistant summarises the request and passes it to the right person to arrange a site visit."],
     ],
@@ -25,8 +25,8 @@ const campaigns = [
   {
     goal: "Online sales",
     steps: [
-      ["Instagram Reel", "A shopper sees a short video showing how to brew your coffee at home."],
-      ["Product page", "A tagged link takes them to the featured roast, with grind options, delivery costs and a clear way to buy."],
+      ["Instagram Reel", "A shopper watches a Lucknow boutique show the fabric and stitching of a chikankari kurta."],
+      ["Product page", "A tracked link takes them to the featured kurta with a size guide, delivery dates and a clear way to buy."],
       ["Checkout", "Purchase tracking connects the order to the original video so you can compare it with other posts."],
     ],
     metric: "Completed purchases and revenue attributed to each post.",
@@ -41,7 +41,7 @@ export default function CampaignExamples() {
     <section aria-labelledby="examples-title" className="border-y border-[var(--color-border)] py-10 sm:py-14">
       <div className="flex flex-wrap items-center justify-between gap-5">
         <h2 id="examples-title" className="font-syne text-3xl font-bold tracking-tight sm:text-4xl">
-          Campaign examples
+          Lucknow campaign examples
         </h2>
         <div role="group" aria-label="Campaign goal" className="flex w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-1 sm:w-fit">
           {campaigns.map(({ goal }, index) => (

@@ -4,13 +4,14 @@ import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight, CalendarDays, Globe, LayoutDashboard, ShoppingBag, Smartphone, Wrench } from "lucide-react";
 import Footer from "@/components/Footer";
 import Navigation from "@/components/Navigation";
+import ServiceSchema from "@/components/ServiceSchema";
 import { serviceGroups } from "@/lib/services";
 import { clientProjects } from "@/lib/work";
 import ProjectPreview from "../work/ProjectPreview";
 import WorkflowExamples from "./WorkflowExamples";
 
-const title = "Website & Mobile App Development | AI Agents & Automation";
-const description = "We build business websites, online stores and Android and iOS apps. Add AI agents and automation for bookings, customer support and everyday operations.";
+const title = "Website & Mobile App Development in Lucknow";
+const description = "Explore our work for Urban Wash and DEEPMAT AAGREH in Lucknow. We build WordPress websites, online stores, booking systems and Android and iOS apps.";
 const image = "/services/web-mobile.webp";
 
 export const metadata: Metadata = {
@@ -54,17 +55,24 @@ export default function DevelopmentPage() {
   return (
     <>
       <Navigation />
+      <ServiceSchema
+        path="/development"
+        title={title}
+        description={description}
+        area="Lucknow"
+        services={["Website development", "Mobile app development", "WordPress development", "E-commerce", "Custom web apps"]}
+      />
       <main lang="en" className="bg-hero-glow bg-no-repeat [background-size:100%_640px]">
         <div className="mx-auto max-w-7xl px-5 pb-16 pt-28 sm:px-8 sm:pb-24 sm:pt-36">
           <header className="grid items-center gap-8 pb-10 sm:pb-16 md:grid-cols-2 lg:pb-20">
             <div>
               <p className="mb-4 text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-blue)]">Website &amp; mobile app development</p>
               <h1 className="font-syne text-[clamp(2.4rem,12vw,4.75rem)] font-bold leading-[1.04] tracking-[-0.055em] md:text-[5.6vw] xl:text-[4.6rem]">
-                Websites, apps<br />
-                <span className="hero-headline-gradient">&amp; AI agents.</span>
+                Websites &amp; apps<br />
+                <span className="hero-headline-gradient">in Lucknow.</span>
               </h1>
               <p className="mt-5 max-w-lg leading-7 text-[var(--color-text-secondary)] lg:text-lg lg:leading-8">
-                We build websites and mobile apps where customers can book, shop and get support. Add AI agents to answer questions and automate follow-ups for your team.
+                We build WordPress websites, online stores and Android and iOS apps. From our Lucknow studio, we can also connect an AI agent to your booking calendar or support inbox.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3 text-sm">
                 <Link href="/#project-enquiry" className="btn-primary inline-flex items-center gap-2 rounded-xl px-4 py-3.5 lg:px-5">
@@ -83,7 +91,10 @@ export default function DevelopmentPage() {
           <WorkflowExamples />
 
           <section id="development-services" aria-labelledby="services-title" className="py-12 sm:py-16">
-            <h2 id="services-title" className="mb-7 font-syne text-3xl font-bold tracking-tight sm:text-4xl">Development services</h2>
+            <h2 id="services-title" className="mb-4 font-syne text-3xl font-bold tracking-tight sm:text-4xl">Website and mobile app development in Lucknow</h2>
+            <p className="mb-7 max-w-3xl leading-7 text-[var(--color-text-secondary)]">
+              If customers usually find you through Google and ask for a quote, start with a mobile-friendly website. A dedicated app makes sense when they come back often to renew a subscription, rebook a service or track an order.
+            </p>
             <div className="grid gap-4 md:grid-cols-2">
               {development.services.map(({ id, title, description }) => {
                 const { Icon, goal, details } = scope[id] ?? { Icon: Globe, goal: development.title, details: description };
@@ -102,7 +113,7 @@ export default function DevelopmentPage() {
           </section>
 
           <section aria-labelledby="work-title">
-            <h2 id="work-title" className="mb-7 font-syne text-3xl font-bold tracking-tight sm:text-4xl">Client projects</h2>
+            <h2 id="work-title" className="mb-7 font-syne text-3xl font-bold tracking-tight sm:text-4xl">Our work with Lucknow businesses</h2>
             <div className="grid gap-10 md:grid-cols-2 md:gap-7">
               {clientProjects.map((project) => (
                 <Link key={project.slug} href={`/work/${project.slug}`} className="group flex flex-col">
@@ -125,7 +136,7 @@ export default function DevelopmentPage() {
               <a href="https://calendly.com/shadabkhaantab/30min" target="_blank" rel="noopener noreferrer" className="btn-primary inline-flex items-center gap-2 rounded-xl px-5 py-3.5">
                 <CalendarDays size={17} aria-hidden /> Book a free call
               </a>
-              <Link href="/#projects" className="home-link">Try the AI Front Desk <ArrowRight size={16} aria-hidden /></Link>
+              <Link href="/marketing" className="home-link">Explore digital marketing in Lucknow <ArrowRight size={16} aria-hidden /></Link>
               <Link href="/ai-automation" className="home-link">Preview WhatsApp AI for clinics <ArrowRight size={16} aria-hidden /></Link>
             </div>
           </section>

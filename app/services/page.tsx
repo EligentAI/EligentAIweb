@@ -6,8 +6,8 @@ import Footer from "@/components/Footer";
 import Navigation from "@/components/Navigation";
 import { serviceGroups } from "@/lib/services";
 
-const title = "Services | AI Automation, Websites, Mobile Apps & Digital Marketing";
-const description = "Explore Eligent AI’s services, from AI receptionists and custom apps to WordPress, SEO, Instagram Reels, paid ads and automated lead follow-up.";
+const title = "Services for Lucknow Businesses & AI Solutions Across India";
+const description = "Explore website development, mobile apps and digital marketing in Lucknow, plus custom AI agents and WhatsApp receptionist previews for businesses across India.";
 
 export const metadata: Metadata = {
   title,

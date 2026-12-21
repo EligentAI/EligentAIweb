@@ -24,7 +24,7 @@ export const translations: Record<Locale, Record<string, any>> = {
     hero: {
       headline: "Websites, apps & AI systems that",
       accent: "grow your business.",
-      sub: "Launch a website or mobile app, automate everyday tasks with AI and reach new customers through digital marketing.",
+      sub: "We build websites and mobile apps and run digital marketing campaigns for Lucknow businesses. Across India, we build AI agents for bookings, support and follow-ups.",
       primary: "Start a project",
       secondary: "Explore our work"
     },
@@ -329,7 +329,7 @@ export const translations: Record<Locale, Record<string, any>> = {
     hero: {
       headline: "Sitios web, apps e IA para",
       accent: "hacer crecer tu negocio.",
-      sub: "Creamos sitios web y apps, automatizamos tareas con IA y te ayudamos a llegar a nuevos clientes con marketing digital.",
+      sub: "Creamos sitios web, aplicaciones móviles y campañas de marketing digital para negocios de Lucknow. En toda la India desarrollamos agentes de IA para reservas, atención y seguimiento.",
       primary: "Iniciar un proyecto",
       secondary: "Ver proyectos"
     },
@@ -634,7 +634,7 @@ export const translations: Record<Locale, Record<string, any>> = {
     hero: {
       headline: "Sites, applis et IA pour",
       accent: "développer votre activité.",
-      sub: "Nous créons vos sites et applications, automatisons vos tâches avec l’IA et vous aidons à trouver de nouveaux clients grâce au marketing digital.",
+      sub: "À Lucknow, nous créons des sites web, des applications mobiles et des campagnes de marketing digital. Dans toute l’Inde, nos agents IA facilitent les réservations, l’assistance et le suivi client.",
       primary: "Lancer un projet",
       secondary: "Nos projets"
     },

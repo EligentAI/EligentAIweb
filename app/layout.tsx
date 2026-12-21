@@ -27,8 +27,8 @@ export const viewport: Viewport = {
   ],
 };
 
-const homeTitle = "Eligent AI | Websites, Mobile Apps, AI & Digital Marketing";
-const homeDescription = "Explore Eligent AI’s websites, mobile apps, AI automation and digital marketing services. Preview our upcoming WhatsApp AI Receptionist for clinics.";
+const homeTitle = "Eligent AI | Web & App Development, Marketing and AI Agents";
+const homeDescription = "We build websites, mobile apps and digital marketing campaigns in Lucknow and custom AI agents across India. Preview our WhatsApp AI Receptionist for clinics.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -131,7 +131,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "LocalBusiness"],
+      "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
       name: "Eligent AI",
       legalName: "Eligent AI",
@@ -144,8 +144,10 @@ const structuredData = {
       image: `${SITE_URL}/logo2.png`,
       email: "contact@eligentai.com",
       description: homeDescription,
-      slogan: "AI systems that answer, automate and analyze, 24/7",
       knowsAbout: [
+        "Website development",
+        "Mobile app development",
+        "Digital marketing",
         "AI services",
         "AI agents",
         "AI automation",
@@ -229,113 +231,6 @@ const structuredData = {
       description: homeDescription,
       publisher: { "@id": `${SITE_URL}/#organization` },
       inLanguage: ["en", "es", "fr"],
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": `${SITE_URL}/#service`,
-      name: "Eligent AI",
-      alternateName: "EligentAI AI Services",
-      url: SITE_URL,
-      image: `${SITE_URL}/logo2.png`,
-      priceRange: "$$",
-      areaServed: {
-        "@type": "Place",
-        name: "Worldwide",
-      },
-      serviceType: [
-        "Website development",
-        "Mobile app development",
-        "Digital marketing",
-        "AI services",
-        "AI agent development",
-        "AI automation",
-        "AI receptionist",
-        "WhatsApp AI chatbot",
-        "Customer support automation",
-        "RAG knowledge systems",
-        "AI analytics",
-      ],
-      provider: { "@id": `${SITE_URL}/#organization` },
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Lucknow",
-        addressCountry: "IN",
-      },
-      makesOffer: [
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "WhatsApp AI Receptionist",
-            alternateName: ["AI receptionist", "virtual AI receptionist", "AI front desk"],
-            description:
-              "Upcoming WhatsApp receptionist for clinics to answer administrative questions and help staff manage appointment requests.",
-            serviceType: "AI receptionist",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Custom AI Agents",
-            alternateName: ["AI agent development", "autonomous AI agents"],
-            description:
-              "Purpose-built AI agents with tool use: query databases, call APIs, analyze documents, and execute multi-step tasks autonomously for your business workflows.",
-            serviceType: "AI agents",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "AI Business Process Automation",
-            alternateName: ["AI automation", "workflow automation AI"],
-            description:
-              "End-to-end AI automation connecting reasoning with business data — triggering actions, generating reports, and surfacing anomalies automatically.",
-            serviceType: "AI automation",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "AI Customer Support Automation",
-            description:
-              "AI support systems that resolve routine customer tickets automatically with confidence scoring, human escalation, and CSAT analytics.",
-            serviceType: "AI customer support",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "AI Analytics Dashboards",
-            description:
-              "Natural-language business analytics: ask questions in plain English, get SQL, charts, and AI-driven insights automatically.",
-            serviceType: "AI analytics",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "AI Knowledge Assistants",
-            description:
-              "RAG-powered AI assistants that answer questions from company documents, wikis, and internal knowledge bases.",
-            serviceType: "RAG AI assistant",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "AI Front Desk for Clinics & Hospitals",
-            description:
-              "Multi-tenant AI front desk that answers patients 24/7 from clinic knowledge bases, books appointments with real doctor schedules, and alerts staff on Telegram.",
-            serviceType: "AI front desk",
-          },
-        },
-      ],
     },
   ],
 };

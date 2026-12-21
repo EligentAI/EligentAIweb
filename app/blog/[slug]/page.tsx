@@ -248,10 +248,10 @@ export default async function BlogPostPage({ params }: Props) {
               Back to blog
             </Link>
             <Link
-              href="/#contact"
+              href="/ai-automation"
               className="btn-primary inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-[13px] font-semibold"
             >
-              Talk to Eligent AI
+              Preview the WhatsApp AI Receptionist for clinics
             </Link>
           </div>
         </div>

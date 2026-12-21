@@ -5,12 +5,13 @@ import { FaWhatsapp } from "react-icons/fa";
 import AiDemoGrid from "@/components/AiDemoGrid";
 import Footer from "@/components/Footer";
 import Navigation from "@/components/Navigation";
+import ServiceSchema from "@/components/ServiceSchema";
 import { serviceGroups } from "@/lib/services";
 import { translations } from "@/lib/translations";
 import ClinicPreview from "./ClinicPreview";
 
-const title = "AI Agents & Automation | WhatsApp AI Receptionist for Clinics";
-const description = "Preview our WhatsApp AI Receptionist for clinics and request early access. Explore custom AI agents, support automation, reporting and connected workflows.";
+const title = "Custom AI Agents & WhatsApp AI Receptionist in India";
+const description = "We build custom AI agents across India. Preview the WhatsApp AI Receptionist for clinics, request early access or ask about the salon edition in development.";
 const image = "/services/ai-automation.webp";
 
 export const metadata: Metadata = {
@@ -36,6 +37,13 @@ export default function AutomationPage() {
   return (
     <>
       <Navigation />
+      <ServiceSchema
+        path="/ai-automation"
+        title={title}
+        description={description}
+        area="India"
+        services={["Custom AI agent development", "AI receptionist development", "Workflow automation", "Customer support automation"]}
+      />
       <main lang="en" className="bg-hero-glow bg-no-repeat [background-size:100%_720px]">
         <div className="mx-auto max-w-7xl px-5 pb-16 pt-28 sm:px-8 sm:pb-24 sm:pt-36">
           <section id="whatsapp-ai" aria-labelledby="clinic-title" className="grid items-start gap-9 pb-10 sm:pb-14 md:grid-cols-2 lg:gap-16">
@@ -51,7 +59,7 @@ export default function AutomationPage() {
                 <span className="hero-headline-gradient">for clinics.</span>
               </h1>
               <p className="mt-5 max-w-lg leading-7 text-[var(--color-text-secondary)] lg:text-lg lg:leading-8">
-                When a patient messages after hours, our receptionist will answer questions about your clinic, check available times and send booking requests to your staff for confirmation.
+                We’re building a WhatsApp receptionist for clinics across India. After hours, patients will be able to ask about fees, check available times and send a booking request for your staff to confirm.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3 text-sm">
                 <a href={whatsapp(translations.en.whatsapp.message)} target="_blank" rel="noopener noreferrer"
@@ -76,7 +84,7 @@ export default function AutomationPage() {
               </p>
               <h2 id="salon-title" className="font-syne text-xl font-bold tracking-tight sm:text-2xl">WhatsApp AI Receptionist for salons</h2>
               <p className="mt-2 max-w-2xl text-[15px] leading-6 text-[var(--color-text-secondary)]">
-                We’re building a salon edition too. Tell us how your team handles service enquiries, stylist preferences and appointment changes.
+                We’re developing a version for salons across India. Tell us how your team handles service enquiries, stylist preferences and appointment changes.
               </p>
             </div>
             <a href={whatsapp(salonMessage)} target="_blank" rel="noopener noreferrer"
@@ -87,11 +95,11 @@ export default function AutomationPage() {
 
           <section id="ai-services" aria-labelledby="services-title" className="grid items-start gap-6 py-14 sm:py-20 lg:grid-cols-[2fr_3fr] lg:gap-16">
             <div className="lg:sticky lg:top-28">
-              <h2 id="services-title" className="font-syne text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">AI agents &amp; automation</h2>
+              <h2 id="services-title" className="font-syne text-3xl font-bold tracking-tight sm:text-4xl lg:text-[2.75rem]">Custom AI agents for businesses across India</h2>
               <p className="mt-4 max-w-xl leading-7 text-[var(--color-text-secondary)]">
                 An enquiry lands in your inbox. An AI agent reads it, checks your service catalogue and drafts a reply. An automated workflow adds the lead to your CRM and assigns a follow-up to the right person.
               </p>
-              <p className="mt-3 max-w-xl leading-7 text-[var(--color-text-secondary)]">We build around the tools you use and the decisions you want your team to keep.</p>
+              <p className="mt-3 max-w-xl leading-7 text-[var(--color-text-secondary)]">We work remotely with your team to connect your existing tools, test real enquiry scenarios and agree on which actions need staff approval.</p>
               <a href="#ai-demos" className="home-link mt-5">Try the demos <ArrowDown size={16} aria-hidden /></a>
             </div>
             <div className="divide-y divide-[var(--color-border)] border-y border-[var(--color-border)]">
@@ -121,6 +129,26 @@ export default function AutomationPage() {
               Try our website receptionist, ask a support question or explore sample business data. The WhatsApp receptionist is still in development.
             </p>
             <AiDemoGrid />
+          </section>
+
+          <section aria-labelledby="reception-questions" className="mt-14 border-t border-[var(--color-border)] pt-10 sm:mt-20 sm:pt-14">
+            <h2 id="reception-questions" className="font-syne text-3xl font-bold tracking-tight sm:text-4xl">Planning a WhatsApp receptionist</h2>
+            <div className="mt-7 grid gap-7 md:grid-cols-2 md:gap-12">
+              <div>
+                <h3 className="font-syne text-xl font-semibold">Who confirms a clinic appointment?</h3>
+                <p className="mb-4 mt-2 leading-7 text-[var(--color-text-secondary)]">
+                  In the clinic preview, a patient picks a time or asks for a callback. Reception reviews the request and confirms the appointment. The clinic decides which hours, fees and services the assistant can share.
+                </p>
+                <Link className="home-link" href="/blog/clinic-ai-faqs-without-guessing-rag">How a clinic assistant answers FAQs <ArrowRight size={16} aria-hidden /></Link>
+              </div>
+              <div>
+                <h3 className="font-syne text-xl font-semibold">What should a salon share with us?</h3>
+                <p className="mb-4 mt-2 leading-7 text-[var(--color-text-secondary)]">
+                  Start with your service menu, typical appointment lengths and how you handle rescheduling. A sample enquiry helps us understand when the assistant should involve a stylist or the front desk.
+                </p>
+                <a className="home-link" href="#salons">Enquire about the salon edition <ArrowRight size={16} aria-hidden /></a>
+              </div>
+            </div>
           </section>
 
           <section className="mt-14 rounded-3xl border border-[var(--color-mint-border)] bg-[var(--color-mint-dim)] p-6 sm:mt-20 sm:p-10">

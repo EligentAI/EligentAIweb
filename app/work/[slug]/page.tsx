@@ -20,7 +20,7 @@ function getProject(slug: string) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const project = getProject((await params).slug);
   const canonical = `/work/${project.slug}`;
-  const title = `${project.name} | ${project.service}`;
+  const title = `${project.name} | ${project.service} in ${project.location.split(",")[0]}`;
   const description = project.summary;
   const images = [`/work/${project.slug}.jpg`];
   return {
@@ -107,6 +107,9 @@ export default async function CaseStudy({ params }: Props) {
             <h2 className={heading}>Results and next steps</h2>
             <p className={body}>{project.outcome}</p>
             <p className={body}>{project.status}</p>
+            <Link href="/development" className="home-link">
+              Website and mobile app development in Lucknow <ArrowUpRight size={16} aria-hidden />
+            </Link>
           </section>
         </div>
       </div>

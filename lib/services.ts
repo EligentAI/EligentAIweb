@@ -4,10 +4,11 @@ export const serviceGroups = [
     title: "AI & automation",
     summary: "Answer customer questions, book appointments and automate routine work.",
     accent: "var(--color-mint-text)",
-    example: "A clinic can answer questions after hours, offer available slots and send each booking request to staff for confirmation.",
+    example: "We build AI agents for businesses across India. Our upcoming WhatsApp receptionist will help clinics handle appointment requests after hours. A salon edition is in development.",
     links: [
-      { label: "Explore AI agents & automation", href: "/ai-automation" },
+      { label: "Custom AI agents for businesses in India", href: "/ai-automation#ai-services" },
       { label: "Preview WhatsApp AI for clinics", href: "/ai-automation#whatsapp-ai" },
+      { label: "WhatsApp AI Receptionist for salons", href: "/ai-automation#salons" },
       { label: "Try the AI Front Desk", href: "/#projects" },
       { label: "Explore the AI demos", href: "/work#ai-demos" },
     ],
@@ -51,7 +52,8 @@ export const serviceGroups = [
     accent: "var(--color-blue)",
     example: "Urban Wash customers can browse 17 car care services before signing in. For DEEPMAT AAGREH, we built a WordPress site with a project gallery and product catalogue.",
     links: [
-      { label: "Explore website & app development", href: "/development" },
+      { label: "Website development in Lucknow", href: "/development#websites" },
+      { label: "Mobile app development in Lucknow", href: "/development#mobile-apps" },
       { label: "Urban Wash case study", href: "/work/urban-wash" },
       { label: "Deepmat Aagreh case study", href: "/work/deepmat-aagreh" },
     ],
@@ -93,9 +95,9 @@ export const serviceGroups = [
     title: "Digital marketing",
     summary: "Reach customers through search, social media and ads, then track what leads to sales.",
     accent: "var(--color-purple)",
-    example: "For a local service business, we can connect a Google search ad to a booking page and track which enquiries turn into appointments.",
+    example: "For a salon in Lucknow, we can connect a Google search ad to a booking page and track which enquiries turn into appointments.",
     links: [
-      { label: "Explore digital marketing", href: "/marketing" },
+      { label: "Digital marketing in Lucknow", href: "/marketing" },
       { label: "Book a free strategy call", href: "https://calendly.com/shadabkhaantab/30min" },
     ],
     services: [
