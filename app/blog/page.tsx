@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "Eligent AI Blog: AI Front Desk, RAG & Production AI",
     description:
       "Guides on grounded clinic AI, RAG accuracy, AI front desk systems, and production AI agents.",
-    url: "https://eligentai.com/blog",
+    url: "/blog",
     type: "website",
     siteName: "Eligent AI",
   },

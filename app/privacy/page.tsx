@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
   openGraph: {
     title: "Privacy Policy | Eligent AI",
-    url: "https://eligentai.com/privacy",
+    url: "/privacy",
     type: "website",
     siteName: "Eligent AI",
   },

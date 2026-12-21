@@ -4,8 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/lib/theme-provider";
 import { LanguageProvider } from "@/lib/language-provider";
 import MotionProvider from "@/components/MotionProvider";
-
-const SITE_URL = "https://eligentai.com";
+import { SITE_URL } from "@/lib/site";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -185,7 +184,7 @@ const structuredData = {
         "https://x.com/shadabbuilds",
         "https://youtube.com/@eligentai",
         "https://github.com/EligentAI",
-        "https://eligentai.com",
+        SITE_URL,
       ],
     },
     {

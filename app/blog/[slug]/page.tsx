@@ -9,8 +9,8 @@ import AiFrontDeskVsHumanArticle from "@/components/blog/AiFrontDeskVsHumanArtic
 import ClinicAiFaqsRagArticle from "@/components/blog/ClinicAiFaqsRagArticle";
 import EmbedAiFrontDeskArticle from "@/components/blog/EmbedAiFrontDeskArticle";
 import { formatBlogDate, getAllPosts, getPost } from "@/lib/blog";
+import { SITE_URL as SITE } from "@/lib/site";
 
-const SITE = "https://eligentai.com";
 /** Drop your headshot here: public/shadab-khan.jpg (or .png / .webp). */
 const AUTHOR_PHOTO_CANDIDATES = [
   "shadab-khan.jpg",
