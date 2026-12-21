@@ -67,7 +67,8 @@ export const translations: Record<Locale, Record<string, any>> = {
         "I’ve sent your 11 am request to the clinic. The team will confirm it here."
       ],
       for: "for clinics",
-      later: "Support for salons is planned for a later release."
+      preview: "Try the clinic preview",
+      later: "We’re also developing a version for salons."
     },
     featured: {
       title: "Featured client work",
@@ -254,7 +255,7 @@ export const translations: Record<Locale, Record<string, any>> = {
         ],
         [
           "Is the WhatsApp AI Receptionist available now?",
-          "We’re preparing the first release for clinics. You can request early access on WhatsApp. Salon support is planned for a later release. The AI Front Desk website demo is available today."
+          "We’re preparing the first release for clinics. You can request early access on WhatsApp. A salon edition is also in development. The AI Front Desk website demo is available today."
         ],
         [
           "Can you run marketing for a website you didn’t build?",
@@ -371,7 +372,8 @@ export const translations: Record<Locale, Record<string, any>> = {
         "He enviado la solicitud para las 11 a la clínica. El equipo te confirmará por aquí."
       ],
       for: "para clínicas",
-      later: "La versión para salones de belleza llegará después."
+      preview: "Probar la vista previa para clínicas",
+      later: "También estamos desarrollando una versión para salones de belleza."
     },
     featured: {
       title: "Proyectos destacados",
@@ -558,7 +560,7 @@ export const translations: Record<Locale, Record<string, any>> = {
         ],
         [
           "¿Ya está disponible el recepcionista IA en WhatsApp?",
-          "Preparamos la primera versión para clínicas. Puedes solicitar acceso anticipado por WhatsApp. La versión para salones llegará después. La demo web de AI Front Desk ya está disponible."
+          "Preparamos la primera versión para clínicas. Puedes solicitar acceso anticipado por WhatsApp. También estamos desarrollando una versión para salones de belleza. La demo web de AI Front Desk ya está disponible."
         ],
         [
           "¿Ofrecéis marketing para una web creada por otra empresa?",
@@ -675,7 +677,8 @@ export const translations: Record<Locale, Record<string, any>> = {
         "Votre demande pour 11 h a été transmise. La clinique vous confirmera ici le rendez-vous."
       ],
       for: "pour les cliniques",
-      later: "La version pour les salons de coiffure suivra."
+      preview: "Essayer l’aperçu pour les cliniques",
+      later: "Nous développons aussi une version pour les salons de coiffure."
     },
     featured: {
       title: "Projets clients",
@@ -846,7 +849,7 @@ export const translations: Record<Locale, Record<string, any>> = {
         ],
         [
           "Le réceptionniste IA sur WhatsApp est-il disponible ?",
-          "Nous préparons la première version pour les cliniques. Demandez un accès anticipé sur WhatsApp. Les salons suivront. La démo web AI Front Desk est déjà disponible."
+          "Nous préparons la première version pour les cliniques. Demandez un accès anticipé sur WhatsApp. Une version pour les salons de coiffure est également en développement. La démo web AI Front Desk est déjà disponible."
         ],
         [
           "Proposez-vous du marketing pour un site réalisé ailleurs ?",

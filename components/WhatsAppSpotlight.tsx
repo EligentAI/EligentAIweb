@@ -1,6 +1,7 @@
 "use client";
 
 import { CalendarCheck, CheckCheck, MessagesSquare, UserCheck } from "lucide-react";
+import Link from "next/link";
 import { FaWhatsapp } from "react-icons/fa";
 import { useLanguage } from "@/lib/language-provider";
 
@@ -33,7 +34,8 @@ export default function WhatsAppSpotlight() {
             className="btn-primary inline-flex items-center gap-2.5 rounded-xl px-5 py-3.5 text-sm">
             <FaWhatsapp size={18} aria-hidden className="shrink-0" />{w.cta}
           </a>
-          <p className="mt-3 text-[13px] text-[var(--color-text-secondary)]">{w.later}</p>
+          <p className="mt-4 text-sm"><Link className="home-link" href="/ai-automation">{w.preview} →</Link></p>
+          <p className="mt-2 text-[13px] text-[var(--color-text-secondary)]"><Link className="hover:underline" href="/ai-automation#salons">{w.later}</Link></p>
         </div>
         <figure className="mx-auto w-full max-w-md overflow-hidden rounded-3xl border border-white/10 bg-[#0b141a] text-[#f1f7f7] shadow-xl">
           <figcaption className="flex items-center gap-3 bg-[#1e2b32] px-5 py-4">

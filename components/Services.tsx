@@ -7,7 +7,7 @@ import { useLanguage } from "@/lib/language-provider";
 
 const categories = [
   { id: "web-mobile", href: "/development", color: "var(--color-blue)" },
-  { id: "ai-automation", href: "/services#ai-automation", color: "var(--color-mint-text)" },
+  { id: "ai-automation", href: "/ai-automation", color: "var(--color-mint-text)" },
   { id: "digital-marketing", href: "/marketing", color: "var(--color-purple)" },
 ];
 

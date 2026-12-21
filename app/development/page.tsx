@@ -126,7 +126,7 @@ export default function DevelopmentPage() {
                 <CalendarDays size={17} aria-hidden /> Book a free call
               </a>
               <Link href="/#projects" className="home-link">Try the AI Front Desk <ArrowRight size={16} aria-hidden /></Link>
-              <Link href="/#whatsapp-ai" className="home-link">Preview WhatsApp AI for clinics <ArrowRight size={16} aria-hidden /></Link>
+              <Link href="/ai-automation" className="home-link">Preview WhatsApp AI for clinics <ArrowRight size={16} aria-hidden /></Link>
             </div>
           </section>
         </div>

@@ -30,9 +30,9 @@ export default function Navigation() {
   const links = [
     { label: t.nav.services, href: "/services", section: "services" },
     { label: t.nav.development, href: "/development" },
+    { label: t.footer.automation, href: "/ai-automation", section: "whatsapp-ai" },
     { label: t.nav.marketing, href: "/marketing" },
     { label: t.nav.work, href: "/work", section: "case-studies" },
-    { label: "WhatsApp AI", href: homePath + "#whatsapp-ai", section: "whatsapp-ai" },
     { label: t.nav.about, href: homePath + "#about", section: "about" },
     { label: t.nav.blog, href: "/blog" },
     { label: t.nav.contact, href: homePath + "#contact", section: "contact" },
@@ -61,7 +61,7 @@ export default function Navigation() {
       }
     };
     const close = () => setOpen(null);
-    const desktop = window.matchMedia("(min-width: 1100px)");
+    const desktop = window.matchMedia("(min-width: 1152px)");
     desktop.addEventListener("change", close);
     document.addEventListener("keydown", escape);
     document.addEventListener("pointerdown", dismiss);
@@ -81,7 +81,7 @@ export default function Navigation() {
     return (
       <NavLink key={href} href={href} onClick={() => setOpen(null)}
         aria-current={current ? "page" : highlighted && href.includes("#") ? "location" : undefined}
-        className={`flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-3 text-sm font-medium transition-colors hover:text-[var(--color-mint-text)] min-[1100px]:px-2 min-[1100px]:py-2 min-[1100px]:text-[13px] xl:px-3.5 ${highlighted ? "bg-[var(--color-mint-dim)] text-[var(--color-mint-text)]" : "text-[var(--color-text-secondary)]"}`}>
+        className={`flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-3 text-sm font-medium transition-colors hover:text-[var(--color-mint-text)] min-[1152px]:px-2 min-[1152px]:py-2 min-[1152px]:text-[13px] xl:px-3.5 ${highlighted ? "bg-[var(--color-mint-dim)] text-[var(--color-mint-text)]" : "text-[var(--color-text-secondary)]"}`}>
         {section === "whatsapp-ai" && <FaWhatsapp size={16} className="text-[var(--color-mint-text)]" aria-hidden />}
         {label}
       </NavLink>
@@ -110,12 +110,12 @@ export default function Navigation() {
           <Image src="/eligent-mark.webp" width={50} height={50} alt="" unoptimized priority />
           <span>Eligent <span className="text-[var(--color-mint-text)]">AI</span></span>
         </HomeLink>
-        <nav className="hidden min-[1100px]:flex">{renderLinks()}</nav>
+        <nav className="hidden min-[1152px]:flex">{renderLinks()}</nav>
         <div className="flex items-center gap-2">
           {pathname === "/" && (
             <a href="https://wa.me/918188887958" target="_blank" rel="noopener noreferrer"
               aria-label="Chat on WhatsApp" onClick={() => setOpen(null)}
-              className="grid h-10 w-10 place-items-center rounded-xl border border-[var(--color-mint-border)] bg-[var(--color-mint-dim)] text-[var(--color-mint-text)] min-[1100px]:hidden">
+              className="grid h-10 w-10 place-items-center rounded-xl border border-[var(--color-mint-border)] bg-[var(--color-mint-dim)] text-[var(--color-mint-text)] min-[1152px]:hidden">
               <FaWhatsapp size={20} aria-hidden />
             </a>
           )}
@@ -123,7 +123,7 @@ export default function Navigation() {
             aria-label={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}>
             {theme === "light" ? <Moon size={17} /> : <Sun size={17} />}
           </button>
-          <div className="relative hidden min-[1100px]:block">
+          <div className="relative hidden min-[1152px]:block">
             <button ref={langButton} type="button" aria-expanded={open === "language"} aria-label={localeLabels[locale]}
               className={control + " gap-1.5 px-3 text-xs font-semibold uppercase"}
               onClick={() => setOpen(open === "language" ? null : "language")}>
@@ -135,15 +135,15 @@ export default function Navigation() {
               </div>
             )}
           </div>
-          <div className="hidden min-[1100px]:flex">{call}</div>
-          <button ref={menuButton} type="button" className={control + " w-10 min-[1100px]:hidden"}
+          <div className="hidden min-[1152px]:flex">{call}</div>
+          <button ref={menuButton} type="button" className={control + " w-10 min-[1152px]:hidden"}
             onClick={() => setOpen(open === "mobile" ? null : "mobile")} aria-label="Navigation menu" aria-expanded={open === "mobile"}>
             {open === "mobile" ? <X size={20} /> : <Menu size={20} />}
           </button>
         </div>
       </div>
       {open === "mobile" && (
-        <nav className="grid max-h-[calc(100dvh-72px)] overflow-y-auto border-t border-[var(--color-border)] bg-[var(--color-surface)] px-5 pb-6 pt-3 shadow-2xl min-[1100px]:hidden">
+        <nav className="grid max-h-[calc(100dvh-72px)] overflow-y-auto border-t border-[var(--color-border)] bg-[var(--color-surface)] px-5 pb-6 pt-3 shadow-2xl min-[1152px]:hidden">
           <HomeLink href={homePath + "#home"} onClick={() => setOpen(null)} className="p-3 text-sm font-medium">{t.nav.home}</HomeLink>
           {renderLinks()}
           <div className="my-3 flex flex-wrap border-t border-[var(--color-border)] pt-3">{languages}</div>
