@@ -1,48 +1,46 @@
 import { FaWhatsapp } from "react-icons/fa";
+import { translations } from "@/lib/translations";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import WhatsAppSpotlight from "@/components/WhatsAppSpotlight";
 import Projects from "@/components/Projects";
-import CaseStudies from "@/components/CaseStudies";
-import Technology from "@/components/Technology";
+import FeaturedWork from "@/components/FeaturedWork";
 import Process from "@/components/Process";
 import About from "@/components/About";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
-const WA_FAB_URL =
-  "https://wa.me/918188887958?text=" +
-  encodeURIComponent("Hi! I'm interested in an AI solution for my business.");
-
 export default function Home() {
   return (
-    <main className="relative min-h-screen">
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: translations.en.faq.items.map(([name, text]: string[]) => ({
+          "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text },
+        })),
+      }) }} />
       <Navigation />
-      <Hero />
-      <Services />
-      {/* Shipped work first — the live flagship leads; the WhatsApp
-          receptionist stays below as the coming-soon roadmap teaser. */}
-      <Projects />
-      <WhatsAppSpotlight />
-      <CaseStudies />
-      <Technology />
-      <Process />
-      <About />
-      <FAQ />
-      <Contact />
+      <main className="relative min-h-screen">
+        <Hero />
+        <Services />
+        <WhatsAppSpotlight />
+        <FeaturedWork />
+        <Projects />
+        <Process />
+        <About />
+        <FAQ />
+        <Contact />
+        <div className="sticky bottom-2 z-50 hidden h-0 min-[1100px]:block">
+          <a href="https://wa.me/918188887958" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+            className="absolute bottom-4 right-4 grid h-12 w-12 place-items-center rounded-full bg-[#25D366] text-white shadow-lg hover:bg-[#15803D] min-[1400px]:right-6">
+            <FaWhatsapp size={26} aria-hidden />
+          </a>
+        </div>
+      </main>
       <Footer />
-      <a
-        href={WA_FAB_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 rounded-full shadow-lg transition-all duration-300 hover:scale-110 hover:shadow-xl"
-        style={{ background: "#25D366" }}
-        aria-label="Chat on WhatsApp"
-      >
-        <FaWhatsapp size={28} color="white" />
-      </a>
-    </main>
+    </>
   );
 }

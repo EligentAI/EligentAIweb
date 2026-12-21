@@ -28,14 +28,16 @@ export const viewport: Viewport = {
   ],
 };
 
+const homeTitle = "Eligent AI | Websites, Mobile Apps, AI & Digital Marketing";
+const homeDescription = "Explore Eligent AI’s websites, mobile apps, AI automation and digital marketing services. Preview our upcoming WhatsApp AI Receptionist for clinics.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Eligent AI: AI Services, AI Agents, Automation & AI Receptionist",
+    default: homeTitle,
     template: "%s | Eligent AI",
   },
-  description:
-    "Eligent AI builds production AI services: WhatsApp AI receptionist, custom AI agents, business process automation, AI customer support, RAG knowledge assistants, and AI analytics. Fixed price, you own the code. Live demos at eligentai.com.",
+  description: homeDescription,
   keywords: [
     // Brand (spaced + one-word for discovery)
     "Eligent AI",
@@ -43,6 +45,7 @@ export const metadata: Metadata = {
     "eligentai",
     "eligentai.com",
     "Eligent",
+    "web development", "mobile app development", "digital marketing",
     // Core service intents
     "AI services",
     "AI service company",
@@ -93,24 +96,22 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: SITE_URL,
-    title: "Eligent AI: AI Services, AI Agents, Automation & AI Receptionist",
-    description:
-      "Production AI services: AI receptionist on WhatsApp, custom AI agents, support automation, RAG assistants, and analytics copilots. Live demos, fixed pricing, full code ownership.",
+    title: homeTitle,
+    description: homeDescription,
     siteName: "Eligent AI",
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Eligent AI: AI services, agents, automation and receptionist",
+        alt: "Eligent AI | Custom development, AI automation and digital marketing",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Eligent AI: AI Services, Agents & Automation",
-    description:
-      "AI receptionist, custom AI agents, business automation, and AI support systems built for production, with live demos at eligentai.com.",
+    title: homeTitle,
+    description: homeDescription,
     images: ["/opengraph-image"],
     creator: "@shadabbuilds",
   },
@@ -143,8 +144,7 @@ const structuredData = {
       },
       image: `${SITE_URL}/logo2.png`,
       email: "contact@eligentai.com",
-      description:
-        "Eligent AI is an AI engineering studio offering AI services, custom AI agents, business automation, WhatsApp AI receptionist systems, AI customer support, RAG knowledge assistants, and AI analytics for businesses worldwide.",
+      description: homeDescription,
       slogan: "AI systems that answer, automate and analyze, 24/7",
       knowsAbout: [
         "AI services",
@@ -227,15 +227,14 @@ const structuredData = {
       url: SITE_URL,
       name: "Eligent AI",
       alternateName: ["EligentAI", "eligentai", "eligentai.com", "Eligent AI"],
-      description:
-        "Official website of Eligent AI: AI services, AI agents, automation, and AI receptionist solutions.",
+      description: homeDescription,
       publisher: { "@id": `${SITE_URL}/#organization` },
       inLanguage: ["en", "es", "fr"],
     },
     {
       "@type": "ProfessionalService",
       "@id": `${SITE_URL}/#service`,
-      name: "Eligent AI: AI Services & Custom AI Agents",
+      name: "Eligent AI",
       alternateName: "EligentAI AI Services",
       url: SITE_URL,
       image: `${SITE_URL}/logo2.png`,
@@ -245,6 +244,9 @@ const structuredData = {
         name: "Worldwide",
       },
       serviceType: [
+        "Website development",
+        "Mobile app development",
+        "Digital marketing",
         "AI services",
         "AI agent development",
         "AI automation",
@@ -268,7 +270,7 @@ const structuredData = {
             name: "WhatsApp AI Receptionist",
             alternateName: ["AI receptionist", "virtual AI receptionist", "AI front desk"],
             description:
-              "24/7 AI receptionist on WhatsApp that answers inquiries instantly, books appointments, qualifies leads, and hands off to humans — for clinics, hospitals, salons, real estate, hotels, and local businesses.",
+              "Upcoming WhatsApp receptionist for clinics to answer administrative questions and help staff manage appointment requests.",
             serviceType: "AI receptionist",
           },
         },
@@ -332,84 +334,6 @@ const structuredData = {
             description:
               "Multi-tenant AI front desk that answers patients 24/7 from clinic knowledge bases, books appointments with real doctor schedules, and alerts staff on Telegram.",
             serviceType: "AI front desk",
-          },
-        },
-      ],
-    },
-    {
-      "@type": "FAQPage",
-      "@id": `${SITE_URL}/#faq`,
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What AI services does Eligent AI offer?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Eligent AI builds production AI services including WhatsApp AI receptionists, custom AI agents, business process automation, AI customer support systems, RAG knowledge assistants, and AI analytics dashboards. You get fixed pricing and full code ownership.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can you build a WhatsApp AI receptionist for my clinic or local business?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes — it's our flagship solution. Your AI receptionist answers on WhatsApp 24/7: it greets patients or customers, answers common questions, books appointments into your calendar, qualifies leads, and hands over to a human when needed. It works great for clinics, hospitals, salons, real estate agencies, hotels, and any business whose customers live on WhatsApp.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Do you build custom AI agents and automation?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. We design and deploy custom AI agents that use tools (databases, APIs, documents) and AI automation that runs multi-step business workflows end-to-end — from lead handling to reporting.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How long does a typical AI project take?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Most projects fall into two categories — rapid prototypes (1–2 weeks) and production-grade systems (4–8 weeks). A RAG-powered knowledge assistant typically takes 2–3 weeks. A full multi-agent copilot with custom frontend takes 5–8 weeks. We always share a clear timeline before starting.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How much does a project cost?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Pricing depends on the scope and complexity of the system. We offer everything from focused pilot builds to full production systems with custom frontend and deployment. We provide a fixed-price quote after a free 30-minute consultation — no hourly billing, no surprise invoices.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Which tools and platforms can you integrate with?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "WhatsApp Business API, Google Calendar and Calendly, Gmail and Outlook, Google Sheets, Notion, Slack, Telegram, CRMs like HubSpot, plus any custom REST API or database. If your business runs on it, we can usually connect AI to it.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Do you work with startups or enterprises?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Both. Startups get fast MVPs they can demo to investors. Enterprises get production-ready systems that integrate with their existing data and workflows. Our stack scales from a single Streamlit prototype to a full Next.js + FastAPI + PostgreSQL deployment.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Will I own the code after the project?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, 100%. You get full ownership of all code, models, and infrastructure. We deliver clean, documented code pushed to your GitHub repository. No lock-in, no subscriptions, no hidden dependencies on our services.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Do you offer support after delivery?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Every project includes a 2-week post-launch support window for bug fixes at no extra cost. For ongoing maintenance, monitoring, or feature additions, we offer flexible monthly retainer arrangements.",
           },
         },
       ],

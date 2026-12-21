@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Eligent AI: AI services, AI agents, automation and AI receptionist for business";
+  "Eligent AI | Websites, apps, AI and digital marketing";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -65,7 +65,7 @@ export default function OpengraphImage() {
             letterSpacing: "-2px",
           }}
         >
-          <span>AI Systems That Answer,</span>
+          <span>Websites, apps and AI</span>
           <span
             style={{
               backgroundImage: "linear-gradient(135deg, #22C55E 0%, #5080FF 55%, #A855F7 100%)",
@@ -73,7 +73,7 @@ export default function OpengraphImage() {
               color: "transparent",
             }}
           >
-            Automate & Analyze: 24/7
+            for your business.
           </span>
         </div>
 
@@ -85,7 +85,7 @@ export default function OpengraphImage() {
             color: "#B4B4D0",
           }}
         >
-          WhatsApp AI Receptionists · Customer Support AI · Custom AI Agents
+          Custom development · AI automation · Digital marketing
         </div>
 
         <div

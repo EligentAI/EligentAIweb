@@ -1,168 +1,137 @@
 "use client";
 
-import { usePathname, useRouter } from "next/navigation";
-import { Mail, ArrowUp, MapPin, Clock, Zap } from "lucide-react";
-import { FaLinkedin, FaYoutube, FaWhatsapp } from "react-icons/fa";
+import { useId, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { ArrowUp, ArrowUpRight, ChevronDown, Clock, Mail, MapPin } from "lucide-react";
+import { FaLinkedin, FaWhatsapp, FaYoutube } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { useLanguage } from "@/lib/language-provider";
 
-export default function Footer() {
-  const { t } = useLanguage();
-  const pathname = usePathname();
-  const router = useRouter();
+const socials = [
+  { label: "LinkedIn · Shadab Khan", href: "https://www.linkedin.com/in/shadabkhanai", Icon: FaLinkedin },
+  { label: "X · @shadabbuilds", href: "https://x.com/shadabbuilds", Icon: FaXTwitter },
+  { label: "YouTube · Eligent AI", href: "https://youtube.com/@eligentai", Icon: FaYoutube },
+];
 
-  const scrollTo = (href: string) => {
-    const id = href.replace("#", "");
-    if (pathname !== "/") {
-      router.push("/" + href);
-      return;
-    }
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  };
+type FooterLink = { label: string; href: string; featured?: boolean };
+
+const linkStyle = "transition-colors hover:text-[var(--color-mint-text)]";
+const headingStyle = "font-syne text-base font-bold tracking-tight text-[var(--color-text-primary)]";
+
+function LinkGroup({ title, links }: { title: string; links: FooterLink[] }) {
+  const [expanded, setExpanded] = useState(false);
+  const id = useId();
+  const pathname = usePathname();
 
   return (
-    <footer className="relative overflow-hidden" style={{ borderTop: "1px solid var(--color-border)" }}>
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-px" style={{ background: "linear-gradient(90deg, transparent, rgba(22,163,74,0.3), transparent)" }} />
+    <nav aria-label={title} className="border-b border-[var(--color-border)] md:border-0">
+      <h2 className={headingStyle}>
+        <span className="hidden md:block">{title}</span>
+        <button type="button" aria-expanded={expanded} aria-controls={id}
+          className="flex w-full items-center justify-between py-3.5 md:hidden"
+          onClick={() => setExpanded(!expanded)}>
+          {title}
+          <ChevronDown size={17} aria-hidden className={`motion-safe:transition-transform ${expanded ? "rotate-180" : ""}`} />
+        </button>
+      </h2>
+      <ul id={id} className={`${expanded ? "grid" : "hidden"} pb-3 md:mt-3 md:grid md:pb-0`}>
+        {links.map(({ href, label, featured }) => {
+          const [path, fragment] = href.split("#");
+          // Native links keep fragments intact when revisiting a cached page.
+          const samePage = path === pathname;
+          const Anchor = samePage || fragment ? "a" : Link;
+          return (
+            <li key={href}>
+              <Anchor href={samePage ? `#${fragment || "top"}` : href}
+                className={`inline-flex min-h-11 items-center gap-2 py-2 leading-5 md:min-h-9 ${featured ? "font-medium text-[var(--color-mint-text)] hover:underline hover:underline-offset-4" : linkStyle}`}>
+                {label}
+                {featured && <ArrowUpRight size={15} className="shrink-0" aria-hidden />}
+              </Anchor>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  );
+}
 
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="py-16 grid grid-cols-1 md:grid-cols-3 gap-12">
+export default function Footer() {
+  const { t } = useLanguage();
+  const f = t.footer;
+  const pathname = usePathname();
+  const LogoLink = pathname === "/" ? "a" : Link;
 
-          {/* ── Col 1: Brand + social icons ── */}
-          <div className="flex flex-col gap-5">
-            <button onClick={() => scrollTo("#home")} className="flex items-center gap-3 w-fit">
-              <img src="/logo2.png" alt="Eligent AI logo" className="h-16 w-auto" />
-              <span className="font-syne font-bold text-[30px] tracking-tight" style={{ color: "var(--color-text-primary)" }}>
-                Eligent <span style={{ color: "var(--color-mint)" }}>AI</span>
-              </span>
-            </button>
-
-            <p className="text-[14px] leading-relaxed" style={{ color: "var(--color-text-secondary)" }}>
-              {t.footer.tagline}
-            </p>
-
-            {/* Social icon buttons */}
-            <div className="flex items-center gap-3 flex-wrap">
-              <a href="https://www.linkedin.com/in/shadabkhanai" target="_blank" rel="noopener noreferrer" title="LinkedIn — Shadab Khan"
-                className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1"
-                style={{ background: "var(--color-surface2)", border: "1px solid var(--color-border)" }}>
-                <FaLinkedin size={20} color="#0A66C2" />
-              </a>
-              <a href="https://x.com/shadabbuilds" target="_blank" rel="noopener noreferrer" title="X — @shadabbuilds"
-                className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1"
-                style={{ background: "var(--color-surface2)", border: "1px solid var(--color-border)" }}>
-                <FaXTwitter size={20} style={{ color: "var(--color-text-primary)" }} />
-              </a>
-              <a href="https://youtube.com/@eligentai" target="_blank" rel="noopener noreferrer" title="YouTube — Eligent AI"
-                className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1"
-                style={{ background: "var(--color-surface2)", border: "1px solid var(--color-border)" }}>
-                <FaYoutube size={20} color="#FF0000" />
-              </a>
-              <a href="https://wa.me/918188887958" target="_blank" rel="noopener noreferrer" title="WhatsApp"
-                className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1"
-                style={{ background: "var(--color-surface2)", border: "1px solid var(--color-border)" }}>
-                <FaWhatsapp size={20} color="#25D366" />
-              </a>
+  return (
+    <footer id="footer" className="relative scroll-mt-[72px] border-t border-[var(--color-border)] bg-[var(--color-surface)] text-sm text-[var(--color-text-secondary)]">
+      <div aria-hidden className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[var(--color-mint-border)] to-transparent" />
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+        <div className="grid py-6 md:grid-cols-[1fr_0.7fr_1.1fr] md:gap-8 md:py-12 lg:grid-cols-[1.3fr_1fr_0.65fr_1fr] lg:py-14 xl:gap-14">
+          <div className="border-b border-[var(--color-border)] pb-5 md:col-span-3 md:flex md:items-center md:justify-between md:gap-6 lg:col-span-1 lg:block lg:border-0 lg:pb-0">
+            <div>
+              <LogoLink href={pathname === "/" ? "#home" : "/"} className="-ml-2 inline-flex items-center font-syne text-2xl font-bold tracking-tight text-[var(--color-text-primary)] md:-mt-3">
+                <Image src="/eligent-mark.webp" width={52} height={52} alt="" unoptimized />
+                <span>Eligent <span className="text-[var(--color-mint-text)]">AI</span></span>
+              </LogoLink>
+              <p className="mb-2 mt-1 max-w-sm leading-relaxed md:mb-3 lg:max-w-[18rem]">{f.tagline}</p>
+              <p className="flex items-center gap-2 text-[13px]">
+                <MapPin size={15} className="shrink-0 text-[var(--color-mint-text)]" aria-hidden />
+                {f.location}
+              </p>
+            </div>
+            <div className="mt-4 flex gap-2 md:mt-0 lg:mt-5">
+              {socials.map(({ label, href, Icon }) => (
+                <a key={href} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}
+                  className="grid h-10 w-10 place-items-center rounded-full border border-[var(--color-border-hover)] transition-colors hover:border-[var(--color-mint-border)] hover:bg-[var(--color-mint-dim)] hover:text-[var(--color-mint-text)]">
+                  <Icon size={17} aria-hidden />
+                </a>
+              ))}
             </div>
           </div>
 
-          {/* ── Col 2: Studio Info ── */}
-          <div className="flex flex-col gap-5">
-            <p className="text-[14px] font-semibold uppercase tracking-widest" style={{ color: "var(--color-text-muted)" }}>
-              Studio Info
-            </p>
+          <LinkGroup title={t.nav.services} links={[
+            { label: f.websites, href: "/services#websites" },
+            { label: f.apps, href: "/services#mobile-apps" },
+            { label: f.automation, href: "/services#ai-automation" },
+            { label: f.marketing, href: "/marketing" },
+            { label: f.flagship, href: "/#whatsapp-ai", featured: true },
+          ]} />
+          <LinkGroup title={f.company} links={[
+            { label: t.nav.about, href: "/#about" },
+            { label: t.nav.work, href: "/work" },
+            { label: t.nav.blog, href: "/blog" },
+            { label: f.faq, href: "/#faq" },
+            { label: t.nav.contact, href: "/#contact" },
+          ]} />
 
-            <div className="flex flex-col gap-4">
-              <div className="flex items-start gap-4">
-                <div className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0" style={{ background: "rgba(22,163,74,0.10)", border: "1px solid rgba(22,163,74,0.22)" }}>
-                  <MapPin size={15} style={{ color: "var(--color-mint)" }} />
-                </div>
-                <div>
-                  <p className="text-[14px] font-medium mb-0.5" style={{ color: "var(--color-text-primary)" }}>Location</p>
-                  <p className="text-[13px] leading-relaxed" style={{ color: "var(--color-text-secondary)" }}>
-                    🌍 Working Remotely · Worldwide<br />Based in Lucknow, India
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0" style={{ background: "rgba(77,110,255,0.10)", border: "1px solid rgba(77,110,255,0.22)" }}>
-                  <Clock size={15} style={{ color: "#7B9FFF" }} />
-                </div>
-                <div>
-                  <p className="text-[14px] font-medium mb-0.5" style={{ color: "var(--color-text-primary)" }}>Response Time</p>
-                  <p className="text-[13px]" style={{ color: "var(--color-text-secondary)" }}>
-                    We respond within 12 hours<br />Mon – Sat, 9AM – 10PM IST
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0" style={{ background: "rgba(168,85,247,0.10)", border: "1px solid rgba(168,85,247,0.22)" }}>
-                  <Zap size={15} style={{ color: "#C084FC" }} />
-                </div>
-                <div>
-                  <p className="text-[14px] font-medium mb-0.5" style={{ color: "var(--color-text-primary)" }}>Availability</p>
-                  <p className="text-[13px]" style={{ color: "var(--color-text-secondary)" }}>
-                    2 project slots open this quarter<br />Small businesses · Startups · Enterprises
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* ── Col 3: Contact ── */}
-          <div className="flex flex-col gap-5">
-            <p className="text-[14px] font-semibold uppercase tracking-widest" style={{ color: "var(--color-text-muted)" }}>
-              Get In Touch
-            </p>
-
-            <div className="flex flex-col gap-4">
-              <a href="mailto:contact@eligentai.com" className="flex items-center gap-3 p-3.5 rounded-xl transition-all duration-300 hover:-translate-y-0.5" style={{ background: "var(--color-surface2)", border: "1px solid var(--color-border)" }}>
-                <div className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0" style={{ background: "rgba(22,163,74,0.10)", border: "1px solid rgba(22,163,74,0.22)" }}>
-                  <Mail size={18} style={{ color: "var(--color-mint)" }} />
-                </div>
-                <div className="min-w-0">
-                  <p className="text-[13px] uppercase tracking-wide mb-0.5" style={{ color: "var(--color-text-muted)" }}>Email</p>
-                  <p className="text-[14px] font-medium break-all" style={{ color: "var(--color-text-primary)" }}>contact@eligentai.com</p>
-                </div>
+          <div className="pt-5 md:pt-0">
+            <h2 className={headingStyle}>{t.contact.sectionLabel}</h2>
+            <div className="mt-2 flex flex-col items-start md:mt-3">
+              <a href="mailto:contact@eligentai.com" className={`flex min-h-10 items-center gap-2.5 md:min-h-9 ${linkStyle}`}>
+                <Mail size={16} aria-hidden />contact@eligentai.com
               </a>
-
-              <a href="https://wa.me/918188887958" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-3.5 rounded-xl transition-all duration-300 hover:-translate-y-0.5" style={{ background: "var(--color-surface2)", border: "1px solid var(--color-border)" }}>
-                <div className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0" style={{ background: "rgba(37,211,102,0.10)", border: "1px solid rgba(37,211,102,0.22)" }}>
-                  <FaWhatsapp size={18} color="#25D366" />
-                </div>
-                <div>
-                  <p className="text-[13px] uppercase tracking-wide mb-0.5" style={{ color: "var(--color-text-muted)" }}>WhatsApp</p>
-                  <p className="text-[13px] font-medium" style={{ color: "var(--color-text-primary)" }}>Click to chat</p>
-                </div>
+              <a href="https://wa.me/918188887958" target="_blank" rel="noopener noreferrer" className={`flex min-h-10 items-center gap-2.5 md:min-h-9 ${linkStyle}`}>
+                <FaWhatsapp size={17} aria-hidden />{f.chat}
               </a>
-
-              <a href="https://calendly.com/shadabkhaantab/30min" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 py-3 rounded-xl text-[13px] font-semibold transition-all duration-300 hover:-translate-y-0.5 mt-1" style={{ background: "rgba(22,163,74,0.12)", border: "1px solid rgba(22,163,74,0.30)", color: "var(--color-mint)" }}>
-                <Zap size={14} />
-                Book a Free 30-min Call
+              <p className="flex min-h-9 items-center gap-2.5 text-[13px]">
+                <Clock size={16} className="shrink-0" aria-hidden />{f.hours}
+              </p>
+              <a href="https://calendly.com/shadabkhaantab/30min" target="_blank" rel="noopener noreferrer"
+                className="mt-4 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-[var(--color-mint-border)] bg-[var(--color-mint-dim)] px-4 py-2.5 text-balance text-center font-semibold text-[var(--color-mint-text)] transition-colors hover:border-[var(--color-mint-text)] md:w-auto md:px-3 md:text-[13px] xl:px-4 xl:text-sm">
+                {f.call} <ArrowUpRight size={17} className="shrink-0" aria-hidden />
               </a>
             </div>
           </div>
-
         </div>
 
-        {/* ── Bottom bar ── */}
-        <div className="pt-6 pb-24 sm:pb-6 sm:pr-24 2xl:pr-0 flex flex-col sm:flex-row items-center justify-between gap-4" style={{ borderTop: "1px solid var(--color-border)" }}>
-          <p className="text-[12px]" style={{ color: "var(--color-text-muted)" }}>
-            © {new Date().getFullYear()} Eligent AI · eligentai.com · All rights reserved. Built with ❤️ in India.
-            {" · "}
-            <a href="/privacy" className="underline underline-offset-2 transition-colors hover:text-mint">
-              Privacy Policy
-            </a>
-          </p>
-          <button onClick={() => scrollTo("#home")} className="flex items-center gap-2 text-[12px] transition-colors hover:text-mint group" style={{ color: "var(--color-text-muted)" }}>
-            Back to top
-            <div className="w-6 h-6 rounded-md flex items-center justify-center" style={{ border: "1px solid var(--color-border)" }}>
-              <ArrowUp size={12} />
-            </div>
-          </button>
+        <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1 border-t border-[var(--color-border)] pb-2 pt-4 text-center text-[13px] sm:pb-4 sm:text-left">
+          <p className="w-full sm:mr-auto sm:w-auto">© {new Date().getFullYear()} Eligent AI. {f.copyright}</p>
+          <Link href="/privacy" className={`py-3 ${linkStyle}`}>{f.privacy}</Link>
+          <a href="#top" className={`flex items-center gap-2 py-3 sm:ml-5 ${linkStyle}`}>
+            {f.backTop} <ArrowUp size={15} aria-hidden />
+          </a>
         </div>
-
       </div>
     </footer>
   );

@@ -18,110 +18,69 @@ export const translations: Record<Locale, Record<string, any>> = {
       about: "About",
       contact: "Contact",
       blog: "Blog",
-      bookDemo: "Book a Demo",
+      bookCall: "Book a call",
     },
     hero: {
-      badge: "AI Engineering Studio",
-      headline1: "We Build AI Systems That",
-      headline2: "Answer, Automate & Analyze",
-      headline3: "for Your Business — 24/7",
-      sub: "From WhatsApp AI receptionists to customer support automation and analytics copilots — we design, build, and deploy production AI systems. Fixed price. You own the code.",
-      cta1: "See Live Demos",
-      cta2: "Book a Free Strategy Call",
-      scrollLabel: "Explore",
-      features: [
-        "Live in Weeks, Not Months",
-        "Fixed-Price — No Surprises",
-        "100% Code Ownership",
-      ],
+      headline: "Websites, apps & AI systems that",
+      accent: "grow your business.",
+      sub: "Launch a website or mobile app, automate everyday tasks with AI and reach new customers through digital marketing.",
+      primary: "Start a project",
+      secondary: "Explore our work"
     },
     services: {
-      sectionLabel: "What We Build",
-      title: "AI Services & Systems We Build",
-      viewAll: "View all services, including websites, mobile apps and marketing",
-      sub: "AI agent development, automation, AI receptionist, and intelligent systems that connect AI reasoning with real business data — engineered by Eligent AI.",
-      learnMore: "Learn more",
+      title: "What we do",
+      viewAll: "All services",
       items: [
-        {
-          title: "WhatsApp AI Receptionist",
-          description:
-            "A 24/7 AI receptionist on WhatsApp that answers every inquiry instantly, books appointments into your calendar, qualifies leads, and hands off to your team when needed. Built for clinics, salons, real estate, and local businesses.",
-        },
-        {
-          title: "AI Customer Support Automation",
-          description:
-            "Intelligent support systems that understand customer inquiries, retrieve relevant knowledge, and generate accurate responses — resolving routine tickets automatically and escalating to humans only when needed.",
-        },
-        {
-          title: "AI Analytics Dashboards",
-          description:
-            "Interactive analytics systems where users query business data using natural language. The AI automatically generates SQL, visualizes results, and surfaces insights.",
-        },
-        {
-          title: "AI Knowledge Assistants",
-          description:
-            "RAG-powered systems that let teams search and retrieve information from company documents, wikis, and internal knowledge bases through natural conversation.",
-        },
-        {
-          title: "AI Business Process Automation",
-          description:
-            "End-to-end workflow automation and AI process automation that connects AI reasoning with your business data, triggering actions, generating reports, and surfacing anomalies automatically.",
-        },
-        {
-          title: "Custom AI Agents",
-          description:
-            "Purpose-built AI agents with tool-use capabilities — able to query databases, call APIs, analyze documents, and execute multi-step reasoning tasks autonomously for your business.",
-        },
-      ],
+        [
+          "Websites & mobile apps",
+          "Launch a company website, online store or booking app. We also improve existing platforms."
+        ],
+        [
+          "AI & automation",
+          "Answer questions, schedule appointments and automate follow-ups with AI connected to your tools."
+        ],
+        [
+          "Digital marketing",
+          "Reach customers through search, social media and paid ads. Track which campaigns lead to sales."
+        ]
+      ]
     },
     whatsapp: {
-      sectionLabel: "Flagship Solution",
-      statusBadge: "Launching soon · Early-access slots open",
-      title1: "Your 24/7 AI Receptionist",
-      title2: "on WhatsApp",
-      sub: "Your customers already message you on WhatsApp — but nobody can reply around the clock. Your AI receptionist answers in seconds, books appointments, qualifies leads, and hands over to your team only when it matters.",
+      sectionLabel: "Flagship product",
+      statusBadge: "Coming soon",
+      title: "WhatsApp AI Receptionist",
+      sub: "When a patient messages after hours, your clinic can still take a booking request. We’re building a WhatsApp receptionist that works with your clinic’s information and schedule.",
       bullets: [
-        {
-          title: "Replies in seconds, 24/7",
-          desc: "Every inquiry answered instantly — nights, weekends, and holidays included.",
-        },
-        {
-          title: "Books appointments automatically",
-          desc: "Checks availability and confirms bookings directly into your calendar.",
-        },
-        {
-          title: "Speaks your customer's language",
-          desc: "English, Hindi, Spanish, French — the AI adapts to each customer automatically.",
-        },
-        {
-          title: "Qualifies leads before you talk",
-          desc: "Collects name, need, and budget so your team only handles serious inquiries.",
-        },
-        {
-          title: "Human handoff when it matters",
-          desc: "Complex or sensitive conversations are routed to your staff instantly.",
-        },
+        "Answer questions about hours, fees and services",
+        "Check available slots and collect appointment requests",
+        "Pass requests to clinic staff for confirmation"
       ],
-      industriesLabel: "Built for",
-      industries: ["Clinics & Hospitals", "Salons & Spas", "Real Estate", "Hotels & Travel", "Local Services", "E-commerce"],
-      cta1: "Request a WhatsApp Demo",
-      cta2: "Book a Free Call",
-      chat: {
-        businessName: "City Care Clinic",
-        status: "online",
-        msg1: "Hi! Do you have any appointment slots tomorrow morning?",
-        msg2: "Good morning! 😊 Yes — Dr. Mehra has openings tomorrow at 9:30 AM and 11:00 AM. Which works better for you?",
-        msg3: "11 AM please. Do you also accept insurance?",
-        msg4: "Done — you're booked for tomorrow at 11:00 AM ✅ And yes, we accept all major insurance providers. Your confirmation is on its way!",
-        footer: "AI Receptionist · replies in ~2 seconds",
-      },
+      cta: "Request early access",
+      message: "Hi Eligent AI! I’d like to request early access to the WhatsApp AI Receptionist for my clinic.",
+      sample: "Example conversation",
+      business: "City Care Clinic",
+      messages: [
+        "Hi, can I see Dr Mehra tomorrow morning?",
+        "There are slots at 9:30 am and 11 am. Which would you prefer?",
+        "11 am, please.",
+        "I’ve sent your 11 am request to the clinic. The team will confirm it here."
+      ],
+      for: "for clinics",
+      later: "Support for salons is planned for a later release."
+    },
+    featured: {
+      title: "Featured client work",
+      all: "All projects",
+      read: "View case study",
+      descriptions: [
+        "Customers can browse all 17 car care services before signing in. We also improved WhatsApp login and payment retries.",
+        "A WordPress website brings the company’s publishing, events and consulting work together with a gallery and enquiry form."
+      ]
     },
     projects: {
-      sectionLabel: "Our Work",
-      title: "AI Agents & Production Systems",
-      sub: "End-to-end AI services built by Eligent AI — AI front desk, support agents, analytics, and automation. Try the live demos yourself.",
-      status: "Production",
-      flagship: "Flagship Build",
+      title: "Live AI demos",
+      launch: "Open live demo",
+      select: "Demo selection",
       stackLabel: "Tech Stack",
       demo: {
         badge: "Live",
@@ -137,7 +96,7 @@ export const translations: Record<Locale, Record<string, any>> = {
         {
           subtitle: "AI Receptionist for Clinics & Hospitals",
           description:
-            "A multi-tenant AI front desk that answers patients 24/7 from the clinic's own knowledge base — no made-up answers — and books appointments against real doctor schedules right inside the chat. Staff get instant Telegram alerts and confirm with one tap; patients receive automatic email confirmations. One line of code installs it on any website — three live clinics run on it today.",
+            "Try a website receptionist for clinics. Ask about opening hours or choose an available appointment. Staff receive the request and can confirm it from their dashboard.",
           features: [
             "24/7 patient chat, grounded in clinic docs",
             "In-chat booking with real time slots",
@@ -239,80 +198,87 @@ export const translations: Record<Locale, Record<string, any>> = {
       ],
     },
     process: {
-      sectionLabel: "Our Process",
-      title: "How We Build AI Systems",
-      sub: "A structured, collaborative process from discovery to production deployment.",
-      steps: [
-        {
-          title: "Problem Discovery",
-          description:
-            "We start by understanding your business processes, data sources, and where AI can have the most meaningful impact. No generic pitches — just a focused analysis of your actual needs.",
-        },
-        {
-          title: "System Architecture Design",
-          description:
-            "We design the AI architecture before writing a single line of code. This includes agent design, data flow, RAG pipeline structure, database schema, and integration points.",
-        },
-        {
-          title: "AI Development",
-          description:
-            "Building the AI core — LangChain agents, RAG pipelines, SQL tools, and LLM integrations. Every component is built for reliability, with proper error handling and prompt engineering.",
-        },
-        {
-          title: "Integration with Business Data",
-          description:
-            "Connecting the AI system to your actual data sources — databases, documents, APIs. We set up vector stores, SQL connectors, and access controls so the AI works with real information.",
-        },
-        {
-          title: "Deployment",
-          description:
-            "Deploying the system to production with monitoring, documentation, and handoff. We ensure the system is stable, performant, and maintainable before considering the project complete.",
-        },
+      why: "Why choose Eligent AI?",
+      values: [
+        [
+          "Clear pricing",
+          "You get a written scope, timeline and price before work begins. We list recurring costs separately."
+        ],
+        [
+          "Code ownership",
+          "We hand over your custom code and show your team how to manage the project."
+        ],
+        [
+          "Support after launch",
+          "We help with fixes after delivery and can look after updates and maintenance."
+        ]
       ],
+      title: "How we work",
+      steps: [
+        [
+          "Discovery",
+          "We agree on your audience, goals and budget."
+        ],
+        [
+          "Design",
+          "You review the layout, content or workflow."
+        ],
+        [
+          "Build",
+          "We develop, connect and test each part."
+        ],
+        [
+          "Launch",
+          "We publish, check and hand over the project."
+        ],
+        [
+          "Support",
+          "We review feedback and plan improvements."
+        ]
+      ]
     },
     about: {
-      sectionLabel: "Who We Are",
-      title: "About Eligent AI",
-      body1:
-        "Eligent AI is an AI engineering studio that designs and deploys production systems for businesses — AI front desk, custom agents, automation, and knowledge assistants.",
-      body2Prefix: "We specialize in",
-      body2Items: [
-        "AI agents",
-        "business automation",
-        "AI front desk & reception",
-        "RAG knowledge systems",
-      ],
-      body2Connector: "and",
-      body3:
-        "We build systems teams can run day to day: answering customers, booking appointments, and automating workflows — with clear ownership and code you keep.",
+      title: "Meet the founder",
       founderName: "Shadab Khan",
-      founderRole: "Founder & AI Engineer",
-      founderBio:
-        "I design, build, and ship each project end to end — from architecture to production — so you always work with one clear owner.",
-      founderCta: "Connect on LinkedIn",
-      values: [
-        {
-          title: "Focused delivery",
-          description:
-            "A small number of projects at a time, so quality and communication stay high — not a factory of half-finished builds.",
-        },
-        {
-          title: "Architecture first",
-          description:
-            "Solid design before heavy coding: agents, data flow, integrations, and failure modes thought through early.",
-        },
-        {
-          title: "Built for production",
-          description:
-            "Demos are useful; systems that stay online are the goal. Reliability, handoff, and maintainability are part of the work.",
-        },
-      ],
+      founderRole: "Founder & AI engineer",
+      founderBio: "I started Eligent AI in Lucknow, India. I work directly with you from our first conversation through launch, whether you’re improving an existing platform or building your first one.",
+      founderCta: "Connect on LinkedIn"
+    },
+    faq: {
+      title: "Frequently asked questions",
+      items: [
+        [
+          "Can you improve my existing website or app?",
+          "Yes. We review your current platform, prioritise fixes and test changes before release. For Urban Wash, that included WhatsApp login, bookings and payment retries."
+        ],
+        [
+          "Is the WhatsApp AI Receptionist available now?",
+          "We’re preparing the first release for clinics. You can request early access on WhatsApp. Salon support is planned for a later release. The AI Front Desk website demo is available today."
+        ],
+        [
+          "Can you run marketing for a website you didn’t build?",
+          "Yes. We can review your current site, set up tracking and plan SEO, social content or paid campaigns around your goals."
+        ],
+        [
+          "What will my project cost?",
+          "After a free discovery call, we quote the work based on scope. Hosting, third-party tools and advertising spend are listed separately where relevant."
+        ],
+        [
+          "How long will the work take?",
+          "The timeline depends on the pages, features and integrations you need. We agree on milestones before starting and share what we need from you at each stage."
+        ]
+      ]
     },
     contact: {
+      formTitle: "Send us a message",
+      projectType: "Project Type",
+      budget: "Estimated Budget (optional)",
+      response: "We typically respond within 12 hours",
+      steps: ["We review your goals and any existing work.","We arrange a free 30-minute call.","You receive a proposal with a timeline and price."],
       sectionLabel: "Get in Touch",
       title1: "Start Building with",
       title2: "Eligent AI",
-      sub: "Have a project in mind or want to understand what AI could do for your business? Reach out and we'll get back to you quickly.",
+      sub: "Tell us about your business, the project you have in mind and what you want to achieve.",
       namePlaceholder: "Your name",
       emailPlaceholder: "your@email.com",
       messagePlaceholder: "Tell us about your project or question...",
@@ -326,10 +292,19 @@ export const translations: Record<Locale, Record<string, any>> = {
       sendAnother: "Send another message",
     },
     footer: {
-      tagline:
-        "AI engineering studio building AI services, AI agents, automation, and WhatsApp AI receptionist systems for modern businesses.",
-      navTitle: "Navigation",
-      connectTitle: "Connect",
+      tagline: "Websites, mobile apps, AI automation and digital marketing for businesses worldwide.",
+      location: "Lucknow, India",
+      websites: "Website development",
+      apps: "Mobile app development",
+      automation: "AI & automation",
+      marketing: "Digital marketing",
+      flagship: "WhatsApp AI for clinics",
+      company: "Company",
+      faq: "FAQs",
+      chat: "Chat on WhatsApp",
+      hours: "Mon–Sat, 9 am–10 pm IST",
+      call: "Book a free 30-min call",
+      privacy: "Privacy policy",
       copyright: "All rights reserved.",
       backTop: "Back to top",
     },
@@ -346,110 +321,69 @@ export const translations: Record<Locale, Record<string, any>> = {
       about: "Nosotros",
       contact: "Contacto",
       blog: "Blog",
-      bookDemo: "Reservar Demo",
+      bookCall: "Reservar llamada",
     },
     hero: {
-      badge: "Estudio de Ingeniería IA",
-      headline1: "Creamos Sistemas de IA que",
-      headline2: "Responden, Automatizan y Analizan",
-      headline3: "para tu Negocio — 24/7",
-      sub: "Desde recepcionistas IA en WhatsApp hasta automatización de soporte al cliente y copilotos de análisis — diseñamos, construimos y desplegamos sistemas de IA en producción. Precio fijo. El código es tuyo.",
-      cta1: "Ver Demos en Vivo",
-      cta2: "Reserva una Llamada Gratis",
-      scrollLabel: "Explorar",
-      features: [
-        "En Producción en Semanas",
-        "Precio Fijo — Sin Sorpresas",
-        "100% Propiedad del Código",
-      ],
+      headline: "Sitios web, apps e IA para",
+      accent: "hacer crecer tu negocio.",
+      sub: "Creamos sitios web y apps, automatizamos tareas con IA y te ayudamos a llegar a nuevos clientes con marketing digital.",
+      primary: "Iniciar un proyecto",
+      secondary: "Ver proyectos"
     },
     services: {
-      sectionLabel: "Lo Que Construimos",
-      title: "Sistemas de IA que Construimos",
-      viewAll: "Ver todos los servicios, incluidas las páginas web, las apps móviles y el marketing",
-      sub: "Ingeniería enfocada en sistemas inteligentes que conectan el razonamiento de IA con datos empresariales reales.",
-      learnMore: "Saber más",
+      title: "Qué hacemos",
+      viewAll: "Todos los servicios",
       items: [
-        {
-          title: "Recepcionista IA en WhatsApp",
-          description:
-            "Un recepcionista IA en WhatsApp 24/7 que responde cada consulta al instante, agenda citas en tu calendario, califica leads y transfiere a tu equipo cuando es necesario. Ideal para clínicas, salones, inmobiliarias y negocios locales.",
-        },
-        {
-          title: "Automatización de Soporte al Cliente",
-          description:
-            "Sistemas de soporte inteligente que comprenden las consultas de los clientes, recuperan conocimiento relevante y generan respuestas precisas — resolviendo tickets rutinarios automáticamente y escalando a humanos solo cuando es necesario.",
-        },
-        {
-          title: "Dashboards de Análisis IA",
-          description:
-            "Sistemas de análisis interactivos donde los usuarios consultan datos empresariales en lenguaje natural. La IA genera SQL automáticamente, visualiza resultados y extrae insights.",
-        },
-        {
-          title: "Asistentes de Conocimiento IA",
-          description:
-            "Sistemas RAG que permiten a los equipos buscar y recuperar información de documentos empresariales, wikis y bases de conocimiento internas mediante conversación natural.",
-        },
-        {
-          title: "Automatización de Procesos Empresariales",
-          description:
-            "Automatización de flujos de trabajo de extremo a extremo que conecta el razonamiento de IA con los datos de su empresa, activando acciones y generando informes automáticamente.",
-        },
-        {
-          title: "Agentes de IA Personalizados",
-          description:
-            "Agentes de IA creados específicamente con capacidades de uso de herramientas — capaces de consultar bases de datos, llamar APIs, analizar documentos y ejecutar tareas de razonamiento múltiple.",
-        },
-      ],
+        [
+          "Sitios web y apps",
+          "Creamos páginas web, tiendas y sistemas de reservas. También mejoramos plataformas existentes."
+        ],
+        [
+          "IA y automatización",
+          "Responde preguntas, agenda citas y automatiza el seguimiento con IA conectada a tus herramientas."
+        ],
+        [
+          "Marketing digital",
+          "Llega a tus clientes con buscadores, redes y anuncios. Mide las ventas de cada campaña."
+        ]
+      ]
     },
     whatsapp: {
-      sectionLabel: "Solución Estrella",
-      statusBadge: "Lanzamiento próximo · Acceso anticipado disponible",
-      title1: "Tu Recepcionista IA 24/7",
-      title2: "en WhatsApp",
-      sub: "Tus clientes ya te escriben por WhatsApp — pero nadie puede responder a toda hora. Tu recepcionista IA responde en segundos, agenda citas, califica leads y transfiere a tu equipo solo cuando importa.",
+      sectionLabel: "Producto estrella",
+      statusBadge: "Próximamente",
+      title: "Recepcionista IA en WhatsApp",
+      sub: "Estamos creando un recepcionista de WhatsApp que utilizará la información y los horarios de tu clínica para atender solicitudes fuera de horario.",
       bullets: [
-        {
-          title: "Responde en segundos, 24/7",
-          desc: "Cada consulta respondida al instante — noches, fines de semana y festivos incluidos.",
-        },
-        {
-          title: "Agenda citas automáticamente",
-          desc: "Verifica disponibilidad y confirma reservas directamente en tu calendario.",
-        },
-        {
-          title: "Habla el idioma de tu cliente",
-          desc: "Español, inglés, hindi, francés — la IA se adapta a cada cliente automáticamente.",
-        },
-        {
-          title: "Califica leads antes de hablar",
-          desc: "Recopila nombre, necesidad y presupuesto para que tu equipo solo atienda consultas serias.",
-        },
-        {
-          title: "Transferencia humana cuando importa",
-          desc: "Las conversaciones complejas o sensibles se dirigen a tu personal al instante.",
-        },
+        "Responde sobre horarios, tarifas y servicios",
+        "Consulta la disponibilidad y recibe solicitudes",
+        "Envía las solicitudes al personal para su confirmación"
       ],
-      industriesLabel: "Diseñado para",
-      industries: ["Clínicas y Hospitales", "Salones y Spas", "Inmobiliarias", "Hoteles y Viajes", "Servicios Locales", "E-commerce"],
-      cta1: "Solicita una Demo en WhatsApp",
-      cta2: "Reserva una Llamada Gratis",
-      chat: {
-        businessName: "Clínica City Care",
-        status: "en línea",
-        msg1: "¡Hola! ¿Tienen citas disponibles mañana por la mañana?",
-        msg2: "¡Buenos días! 😊 Sí — el Dr. Mehra tiene espacios mañana a las 9:30 y a las 11:00. ¿Cuál te conviene más?",
-        msg3: "A las 11 por favor. ¿También aceptan seguro médico?",
-        msg4: "¡Listo! Tu cita quedó agendada para mañana a las 11:00 ✅ Y sí, aceptamos las principales aseguradoras. ¡Tu confirmación está en camino!",
-        footer: "Recepcionista IA · responde en ~2 segundos",
-      },
+      cta: "Solicitar acceso para mi clínica",
+      message: "¡Hola! Me interesa el acceso anticipado al recepcionista IA en WhatsApp para mi clínica.",
+      sample: "Conversación de ejemplo",
+      business: "Clínica City Care",
+      messages: [
+        "¿Puedo ver al Dr. Mehra mañana por la mañana?",
+        "Hay citas a las 9:30 y a las 11. ¿Qué hora prefieres?",
+        "A las 11, por favor.",
+        "He enviado la solicitud para las 11 a la clínica. El equipo te confirmará por aquí."
+      ],
+      for: "para clínicas",
+      later: "La versión para salones de belleza llegará después."
+    },
+    featured: {
+      title: "Proyectos destacados",
+      all: "Todos los proyectos",
+      read: "Ver caso",
+      descriptions: [
+        "Los clientes pueden ver los 17 servicios antes de iniciar sesión. También mejoramos el acceso por WhatsApp y los reintentos de pago.",
+        "Un sitio WordPress reúne sus servicios editoriales, eventos y consultoría con una galería y un formulario de contacto."
+      ]
     },
     projects: {
-      sectionLabel: "Nuestro Trabajo",
-      title: "Nuestros Sistemas de IA",
-      sub: "Sistemas de IA de extremo a extremo construidos y desplegados para necesidades empresariales reales — prueba las demos en vivo.",
-      status: "Producción",
-      flagship: "Proyecto Insignia",
+      title: "Demos de IA en vivo",
+      launch: "Abrir demo",
+      select: "Seleccionar demo",
       stackLabel: "Tecnologías",
       demo: {
         badge: "En vivo",
@@ -567,70 +501,87 @@ export const translations: Record<Locale, Record<string, any>> = {
       ],
     },
     process: {
-      sectionLabel: "Nuestro Proceso",
-      title: "Cómo Construimos Sistemas de IA",
-      sub: "Un proceso estructurado y colaborativo desde el descubrimiento hasta el despliegue en producción.",
-      steps: [
-        {
-          title: "Descubrimiento del Problema",
-          description:
-            "Comenzamos entendiendo sus procesos empresariales, fuentes de datos y dónde la IA puede tener el impacto más significativo. Sin propuestas genéricas — solo un análisis enfocado de sus necesidades reales.",
-        },
-        {
-          title: "Diseño de Arquitectura del Sistema",
-          description:
-            "Diseñamos la arquitectura de IA antes de escribir una sola línea de código. Esto incluye diseño de agentes, flujo de datos, estructura del pipeline RAG, esquema de base de datos y puntos de integración.",
-        },
-        {
-          title: "Desarrollo de IA",
-          description:
-            "Construcción del núcleo de IA — agentes LangChain, pipelines RAG, herramientas SQL e integraciones LLM. Cada componente se construye para la fiabilidad, con manejo de errores adecuado e ingeniería de prompts.",
-        },
-        {
-          title: "Integración con Datos Empresariales",
-          description:
-            "Conectamos el sistema de IA con sus fuentes de datos reales — bases de datos, documentos, APIs. Configuramos almacenes de vectores, conectores SQL y controles de acceso para que la IA trabaje con información real.",
-        },
-        {
-          title: "Despliegue",
-          description:
-            "Desplegamos el sistema en producción con monitoreo, documentación y transferencia. Nos aseguramos de que el sistema sea estable, eficiente y mantenible antes de considerar el proyecto completo.",
-        },
+      why: "¿Por qué elegir Eligent AI?",
+      values: [
+        [
+          "Precios claros",
+          "Acordamos el alcance, el plazo y el precio por escrito. Los costes recurrentes se indican aparte."
+        ],
+        [
+          "Tu código",
+          "Te entregamos el código a medida y enseñamos a tu equipo a gestionar el proyecto."
+        ],
+        [
+          "Soporte continuo",
+          "Resolvemos incidencias tras el lanzamiento y ofrecemos mantenimiento."
+        ]
       ],
+      title: "Cómo trabajamos",
+      steps: [
+        [
+          "Análisis",
+          "Definimos público, objetivos y presupuesto."
+        ],
+        [
+          "Diseño",
+          "Revisas el diseño, el contenido o el flujo."
+        ],
+        [
+          "Desarrollo",
+          "Creamos y probamos cada parte."
+        ],
+        [
+          "Lanzamiento",
+          "Publicamos, verificamos y entregamos."
+        ],
+        [
+          "Soporte",
+          "Revisamos comentarios y mejoras."
+        ]
+      ]
     },
     about: {
-      sectionLabel: "Quiénes Somos",
-      title: "Sobre Eligent AI",
-      body1: "Eligent AI es un pequeño estudio de ingeniería de IA enfocado en construir sistemas inteligentes para empresas modernas.",
-      body2Prefix: "Nos especializamos en",
-      body2Items: ["agentes de IA", "sistemas RAG", "automatización de análisis de datos", "asistentes de conocimiento impulsados por IA"],
-      body2Connector: "y",
-      body3: "Nuestra misión es ayudar a las empresas a transformar sus datos y conocimiento en sistemas inteligentes — herramientas prácticas que funcionan de manera confiable en producción.",
+      title: "Conoce al fundador",
       founderName: "Shadab Khan",
-      founderRole: "Fundador e Ingeniero de IA",
-      founderBio:
-        "Diseño, construyo y entrego cada proyecto de punta a punta — de la arquitectura a producción — para que siempre tengas un responsable claro.",
-      founderCta: "Conectar en LinkedIn",
-      values: [
-        {
-          title: "Ejecución Enfocada",
-          description: "Trabajamos en un pequeño número de proyectos de IA a la vez para entregar ingeniería de alta calidad — no entregas apresuradas.",
-        },
-        {
-          title: "Ingeniería Primero",
-          description: "Cada sistema de IA que construimos comienza con un diseño de arquitectura riguroso. Creemos que las bases sólidas producen sistemas de IA confiables.",
-        },
-        {
-          title: "IA que Funciona",
-          description: "Nuestro objetivo son sistemas que realmente funcionen en producción. Construimos para la fiabilidad, no solo para demos — cada proyecto está diseñado para durar.",
-        },
-      ],
+      founderRole: "Fundador e ingeniero de IA",
+      founderBio: "Fundé Eligent AI en Lucknow, India. Trabajo contigo desde la primera conversación hasta el lanzamiento, tanto si quieres mejorar una plataforma como crear una nueva.",
+      founderCta: "Conectar en LinkedIn"
+    },
+    faq: {
+      title: "Preguntas frecuentes",
+      items: [
+        [
+          "¿Podéis mejorar mi web o app actual?",
+          "Sí. Revisamos la plataforma, priorizamos los cambios y los probamos antes de publicar."
+        ],
+        [
+          "¿Ya está disponible el recepcionista IA en WhatsApp?",
+          "Preparamos la primera versión para clínicas. Puedes solicitar acceso anticipado por WhatsApp. La versión para salones llegará después. La demo web de AI Front Desk ya está disponible."
+        ],
+        [
+          "¿Ofrecéis marketing para una web creada por otra empresa?",
+          "Sí. Revisamos tu web y planificamos el seguimiento, el SEO, las redes y los anuncios según tus objetivos."
+        ],
+        [
+          "¿Cuánto costará mi proyecto?",
+          "Tras una llamada gratuita te damos un presupuesto. El alojamiento, las herramientas y los anuncios se indican por separado."
+        ],
+        [
+          "¿Cuánto tiempo llevará?",
+          "Depende de las funciones e integraciones. Acordamos las etapas antes de empezar."
+        ]
+      ]
     },
     contact: {
+      formTitle: "Envíanos un mensaje",
+      projectType: "Tipo de proyecto",
+      budget: "Presupuesto (opcional)",
+      response: "Solemos responder en 12 horas",
+      steps: ["Revisamos tus objetivos y el trabajo existente.","Concertamos una llamada gratuita de 30 minutos.","Recibes una propuesta con plazos y precio."],
       sectionLabel: "Contáctanos",
       title1: "Empieza a Construir con",
       title2: "Eligent AI",
-      sub: "¿Tienes un proyecto en mente o quieres entender qué puede hacer la IA por tu empresa? Escríbenos y te responderemos rápidamente.",
+      sub: "Cuéntanos sobre tu negocio, tu proyecto y lo que quieres conseguir.",
       namePlaceholder: "Tu nombre",
       emailPlaceholder: "tu@email.com",
       messagePlaceholder: "Cuéntanos sobre tu proyecto o pregunta...",
@@ -644,9 +595,19 @@ export const translations: Record<Locale, Record<string, any>> = {
       sendAnother: "Enviar otro mensaje",
     },
     footer: {
-      tagline: "Estudio de ingeniería de IA que construye recepcionistas IA en WhatsApp, automatización de soporte al cliente y sistemas de IA a medida para empresas modernas.",
-      navTitle: "Navegación",
-      connectTitle: "Conectar",
+      tagline: "Sitios web, apps, automatización con IA y marketing digital para empresas de todo el mundo.",
+      location: "Lucknow, India",
+      websites: "Desarrollo web",
+      apps: "Aplicaciones móviles",
+      automation: "IA y automatización",
+      marketing: "Marketing digital",
+      flagship: "IA en WhatsApp para clínicas",
+      company: "Empresa",
+      faq: "Preguntas frecuentes",
+      chat: "Escríbenos por WhatsApp",
+      hours: "Lun–sáb, 9:00–22:00 IST",
+      call: "Llamada gratis de 30 min",
+      privacy: "Política de privacidad",
       copyright: "Todos los derechos reservados.",
       backTop: "Volver arriba",
     },
@@ -663,112 +624,76 @@ export const translations: Record<Locale, Record<string, any>> = {
       about: "À Propos",
       contact: "Contact",
       blog: "Blog",
-      bookDemo: "Réserver une Démo",
+      bookCall: "Réserver un appel",
     },
     hero: {
-      badge: "Studio d'Ingénierie IA",
-      headline1: "Nous Créons des Systèmes IA qui",
-      headline2: "Répondent, Automatisent & Analysent",
-      headline3: "pour Votre Entreprise — 24/7",
-      sub: "Des réceptionnistes IA sur WhatsApp à l'automatisation du support client et aux copilotes d'analyse — nous concevons, construisons et déployons des systèmes IA en production. Prix fixe. Le code vous appartient.",
-      cta1: "Voir les Démos en Direct",
-      cta2: "Réserver un Appel Gratuit",
-      scrollLabel: "Explorer",
-      features: [
-        "En Production en Semaines",
-        "Prix Fixe — Sans Surprises",
-        "100% Propriété du Code",
-      ],
+      headline: "Sites, applis et IA pour",
+      accent: "développer votre activité.",
+      sub: "Nous créons vos sites et applications, automatisons vos tâches avec l’IA et vous aidons à trouver de nouveaux clients grâce au marketing digital.",
+      primary: "Lancer un projet",
+      secondary: "Nos projets"
     },
     services: {
-      sectionLabel: "Ce que Nous Construisons",
-      title: "Systèmes IA que Nous Construisons",
-      viewAll: "Voir tous les services, y compris les sites web, les applications mobiles et le marketing",
-      sub: "Ingénierie ciblée sur des systèmes intelligents qui connectent le raisonnement IA aux données métier réelles.",
-      learnMore: "En savoir plus",
+      title: "Nos services",
+      viewAll: "Tous les services",
       items: [
-        {
-          title: "Réceptionniste IA sur WhatsApp",
-          description:
-            "Un réceptionniste IA sur WhatsApp 24/7 qui répond instantanément à chaque demande, réserve des rendez-vous dans votre calendrier, qualifie les prospects et transfère à votre équipe si nécessaire. Idéal pour cliniques, salons, immobilier et commerces locaux.",
-        },
-        {
-          title: "Automatisation du Support Client IA",
-          description:
-            "Systèmes de support intelligents qui comprennent les demandes des clients, récupèrent les connaissances pertinentes et génèrent des réponses précises — résolvant automatiquement les tickets courants et escaladant vers un humain uniquement si nécessaire.",
-        },
-        {
-          title: "Tableaux de Bord IA Analytics",
-          description:
-            "Systèmes d'analyse interactifs où les utilisateurs interrogent les données métier en langage naturel. L'IA génère automatiquement du SQL, visualise les résultats et fait ressortir des insights.",
-        },
-        {
-          title: "Assistants de Connaissance IA",
-          description:
-            "Systèmes alimentés par RAG permettant aux équipes de rechercher et récupérer des informations dans des documents d'entreprise, wikis et bases de connaissances internes via une conversation naturelle.",
-        },
-        {
-          title: "Automatisation des Processus Métier IA",
-          description:
-            "Automatisation des flux de travail de bout en bout qui connecte le raisonnement IA à vos données métier, déclenchant des actions, générant des rapports et signalant des anomalies automatiquement.",
-        },
-        {
-          title: "Agents IA Personnalisés",
-          description:
-            "Agents IA conçus sur mesure avec des capacités d'utilisation d'outils — capables d'interroger des bases de données, d'appeler des APIs, d'analyser des documents et d'exécuter des tâches de raisonnement multi-étapes.",
-        },
-      ],
+        [
+          "Sites et applications",
+          "Site vitrine, boutique ou application de réservation. Nous améliorons aussi les plateformes existantes."
+        ],
+        [
+          "IA et automatisation",
+          "Répondez aux questions, gérez les rendez-vous et automatisez les relances avec vos outils."
+        ],
+        [
+          "Marketing digital",
+          "Attirez des clients via les moteurs de recherche, les réseaux et la publicité. Suivez les ventes par campagne."
+        ]
+      ]
     },
     whatsapp: {
-      sectionLabel: "Solution Phare",
-      statusBadge: "Lancement imminent · Accès anticipé ouvert",
-      title1: "Votre Réceptionniste IA 24/7",
-      title2: "sur WhatsApp",
-      sub: "Vos clients vous écrivent déjà sur WhatsApp — mais personne ne peut répondre à toute heure. Votre réceptionniste IA répond en quelques secondes, réserve des rendez-vous, qualifie les prospects et transfère à votre équipe seulement quand c'est important.",
+      sectionLabel: "Produit phare",
+      statusBadge: "Bientôt disponible",
+      title: "Réceptionniste IA sur WhatsApp",
+      sub: "Nous développons un réceptionniste WhatsApp qui utilisera les informations et les horaires de votre clinique pour recueillir les demandes même après la fermeture.",
       bullets: [
-        {
-          title: "Répond en secondes, 24/7",
-          desc: "Chaque demande traitée instantanément — nuits, week-ends et jours fériés inclus.",
-        },
-        {
-          title: "Réserve les rendez-vous automatiquement",
-          desc: "Vérifie les disponibilités et confirme les réservations directement dans votre calendrier.",
-        },
-        {
-          title: "Parle la langue de votre client",
-          desc: "Français, anglais, espagnol, hindi — l'IA s'adapte automatiquement à chaque client.",
-        },
-        {
-          title: "Qualifie les prospects avant l'échange",
-          desc: "Recueille nom, besoin et budget pour que votre équipe ne traite que les demandes sérieuses.",
-        },
-        {
-          title: "Transfert humain quand c'est important",
-          desc: "Les conversations complexes ou sensibles sont dirigées vers votre personnel instantanément.",
-        },
+        "Répondre sur les horaires, les tarifs et les services",
+        "Vérifier les créneaux et recueillir les demandes",
+        "Transmettre les demandes à la clinique pour confirmation"
       ],
-      industriesLabel: "Conçu pour",
-      industries: ["Cliniques & Hôpitaux", "Salons & Spas", "Immobilier", "Hôtels & Voyages", "Services Locaux", "E-commerce"],
-      cta1: "Demander une Démo WhatsApp",
-      cta2: "Réserver un Appel Gratuit",
-      chat: {
-        businessName: "Clinique City Care",
-        status: "en ligne",
-        msg1: "Bonjour ! Avez-vous des créneaux disponibles demain matin ?",
-        msg2: "Bonjour ! 😊 Oui — le Dr Mehra a des disponibilités demain à 9h30 et 11h00. Lequel vous convient le mieux ?",
-        msg3: "11h s'il vous plaît. Acceptez-vous aussi les assurances ?",
-        msg4: "C'est fait — vous êtes réservé pour demain à 11h00 ✅ Et oui, nous acceptons les principales assurances. Votre confirmation arrive !",
-        footer: "Réceptionniste IA · répond en ~2 secondes",
-      },
+      cta: "Demander un accès pour ma clinique",
+      message: "Bonjour ! Je souhaite un accès anticipé au réceptionniste IA sur WhatsApp pour ma clinique.",
+      sample: "Exemple de conversation",
+      business: "Clinique City Care",
+      messages: [
+        "Bonjour, le Dr Mehra est-il disponible demain matin ?",
+        "Il reste 9 h 30 ou 11 h. Quel créneau préférez-vous ?",
+        "11 h, merci.",
+        "Votre demande pour 11 h a été transmise. La clinique vous confirmera ici le rendez-vous."
+      ],
+      for: "pour les cliniques",
+      later: "La version pour les salons de coiffure suivra."
+    },
+    featured: {
+      title: "Projets clients",
+      all: "Tous les projets",
+      read: "Étude de cas",
+      descriptions: [
+        "Les clients consultent les 17 services sans se connecter. Nous avons aussi amélioré la connexion WhatsApp et les nouvelles tentatives de paiement.",
+        "Un site WordPress réunit les services d’édition, les événements et le conseil avec une galerie et un formulaire de contact."
+      ]
     },
     projects: {
-      sectionLabel: "Notre Travail",
-      title: "Nos Systèmes IA",
-      sub: "Systèmes IA de bout en bout construits et déployés pour de vrais besoins métier — essayez les démos en direct.",
-      status: "Production",
-      flagship: "Projet Phare",
+      title: "Démos IA en direct",
+      launch: "Ouvrir la démo",
+      select: "Choisir une démo",
       stackLabel: "Technologies",
       items: [
+        {
+          subtitle: "Accueil en ligne pour les cliniques",
+          description: "L’assistant web répond à partir des informations de la clinique, vérifie les disponibilités et transmet les demandes de rendez-vous à l’équipe.",
+          features: ["Questions pratiques", "Disponibilités", "Alertes au personnel", "Confirmation par e-mail"],
+        },
         {
           subtitle: "Plateforme IA de Support Client",
           description:
@@ -863,70 +788,87 @@ export const translations: Record<Locale, Record<string, any>> = {
       ],
     },
     process: {
-      sectionLabel: "Notre Processus",
-      title: "Comment Nous Construisons des Systèmes IA",
-      sub: "Un processus structuré et collaboratif de la découverte au déploiement en production.",
-      steps: [
-        {
-          title: "Découverte du Problème",
-          description:
-            "Nous commençons par comprendre vos processus métier, vos sources de données et où l'IA peut avoir le plus grand impact. Pas de discours génériques — juste une analyse ciblée de vos besoins réels.",
-        },
-        {
-          title: "Conception de l'Architecture Système",
-          description:
-            "Nous concevons l'architecture IA avant d'écrire une seule ligne de code. Cela inclut la conception d'agents, le flux de données, la structure du pipeline RAG, le schéma de base de données et les points d'intégration.",
-        },
-        {
-          title: "Développement IA",
-          description:
-            "Construction du cœur IA — agents LangChain, pipelines RAG, outils SQL et intégrations LLM. Chaque composant est construit pour la fiabilité, avec une gestion des erreurs appropriée et une ingénierie des prompts.",
-        },
-        {
-          title: "Intégration avec les Données Métier",
-          description:
-            "Connexion du système IA à vos sources de données réelles — bases de données, documents, APIs. Nous configurons des magasins de vecteurs, des connecteurs SQL et des contrôles d'accès pour que l'IA fonctionne avec de vraies informations.",
-        },
-        {
-          title: "Déploiement",
-          description:
-            "Déploiement du système en production avec surveillance, documentation et transfert. Nous veillons à ce que le système soit stable, performant et maintenable avant de considérer le projet terminé.",
-        },
+      why: "Pourquoi choisir Eligent AI ?",
+      values: [
+        [
+          "Tarifs clairs",
+          "Le périmètre, le délai et le prix sont convenus par écrit. Les frais récurrents sont détaillés."
+        ],
+        [
+          "Votre code",
+          "Vous recevez le code sur mesure et votre équipe apprend à gérer le projet."
+        ],
+        [
+          "Suivi après lancement",
+          "Nous corrigeons les problèmes et proposons un service de maintenance."
+        ]
       ],
+      title: "Notre méthode",
+      steps: [
+        [
+          "Découverte",
+          "Définissons le public, les objectifs et le budget."
+        ],
+        [
+          "Conception",
+          "Vous validez la maquette ou le parcours."
+        ],
+        [
+          "Réalisation",
+          "Nous développons et testons chaque partie."
+        ],
+        [
+          "Lancement",
+          "Nous publions et vérifions le projet."
+        ],
+        [
+          "Suivi",
+          "Vos retours guident les améliorations."
+        ]
+      ]
     },
     about: {
-      sectionLabel: "Qui Nous Sommes",
-      title: "À Propos de Eligent AI",
-      body1: "Eligent AI est un petit studio d'ingénierie IA axé sur la construction de systèmes intelligents pour les entreprises modernes.",
-      body2Prefix: "Nous nous spécialisons dans",
-      body2Items: ["les agents IA", "les systèmes RAG", "l'automatisation de l'analyse de données", "les assistants de connaissance alimentés par IA"],
-      body2Connector: "et",
-      body3: "Notre mission est d'aider les entreprises à transformer leurs données et leurs connaissances en systèmes intelligents — des outils pratiques qui fonctionnent de manière fiable en production.",
+      title: "Le fondateur",
       founderName: "Shadab Khan",
-      founderRole: "Fondateur & Ingénieur IA",
-      founderBio:
-        "Je conçois, construis et livre chaque projet de bout en bout — de l'architecture à la production — pour un interlocuteur unique et clair.",
-      founderCta: "Se connecter sur LinkedIn",
-      values: [
-        {
-          title: "Exécution Ciblée",
-          description: "Nous travaillons sur un petit nombre de projets IA à la fois pour livrer une ingénierie de haute qualité — pas des livrables précipités.",
-        },
-        {
-          title: "L'Ingénierie d'Abord",
-          description: "Chaque système IA que nous construisons commence par une conception d'architecture rigoureuse. Nous croyons que des fondations solides produisent des systèmes IA fiables.",
-        },
-        {
-          title: "Une IA qui Fonctionne",
-          description: "Notre objectif est des systèmes qui fonctionnent réellement en production. Nous construisons pour la fiabilité, pas seulement pour les démos — chaque projet est conçu pour durer.",
-        },
-      ],
+      founderRole: "Fondateur et ingénieur IA",
+      founderBio: "J’ai fondé Eligent AI à Lucknow, en Inde. Je travaille directement avec vous du premier échange au lancement, pour améliorer une plateforme ou créer votre premier site.",
+      founderCta: "Me suivre sur LinkedIn"
+    },
+    faq: {
+      title: "Questions fréquentes",
+      items: [
+        [
+          "Pouvez-vous améliorer mon site ou mon application ?",
+          "Oui. Nous examinons votre plateforme, classons les priorités et testons les modifications avant la mise en ligne."
+        ],
+        [
+          "Le réceptionniste IA sur WhatsApp est-il disponible ?",
+          "Nous préparons la première version pour les cliniques. Demandez un accès anticipé sur WhatsApp. Les salons suivront. La démo web AI Front Desk est déjà disponible."
+        ],
+        [
+          "Proposez-vous du marketing pour un site réalisé ailleurs ?",
+          "Oui. Nous évaluons votre site et planifions le suivi, le référencement, les réseaux ou la publicité."
+        ],
+        [
+          "Combien coûte un projet ?",
+          "Après un appel gratuit, nous proposons un devis. Hébergement, outils et publicité sont détaillés séparément."
+        ],
+        [
+          "Quels sont les délais ?",
+          "Ils dépendent des fonctionnalités et intégrations. Nous convenons des étapes avant de commencer."
+        ]
+      ]
     },
     contact: {
+      formTitle: "Envoyez-nous un message",
+      projectType: "Type de projet",
+      budget: "Budget estimé (facultatif)",
+      response: "Nous répondons généralement sous 12 heures",
+      steps: ["Nous examinons vos objectifs et le travail existant.","Nous organisons un appel gratuit de 30 minutes.","Vous recevez une proposition avec délais et prix."],
       sectionLabel: "Contactez-Nous",
       title1: "Commencez à Construire avec",
       title2: "Eligent AI",
-      sub: "Vous avez un projet en tête ou voulez comprendre ce que l'IA peut faire pour votre entreprise ? Contactez-nous et nous vous répondrons rapidement.",
+      sub: "Parlez-nous de votre activité, de votre projet et de vos objectifs.",
       namePlaceholder: "Votre nom",
       emailPlaceholder: "vous@email.com",
       messagePlaceholder: "Parlez-nous de votre projet ou de votre question...",
@@ -940,9 +882,19 @@ export const translations: Record<Locale, Record<string, any>> = {
       sendAnother: "Envoyer un autre message",
     },
     footer: {
-      tagline: "Studio d'ingénierie IA construisant des réceptionnistes IA sur WhatsApp, l'automatisation du support client et des systèmes IA sur mesure pour les entreprises modernes.",
-      navTitle: "Navigation",
-      connectTitle: "Connexion",
+      tagline: "Sites, applications mobiles, automatisation par IA et marketing digital pour les entreprises du monde entier.",
+      location: "Lucknow, Inde",
+      websites: "Création de sites web",
+      apps: "Applications mobiles",
+      automation: "IA et automatisation",
+      marketing: "Marketing digital",
+      flagship: "IA WhatsApp pour cliniques",
+      company: "Entreprise",
+      faq: "FAQ",
+      chat: "Écrire sur WhatsApp",
+      hours: "Lun–sam, 9 h–22 h IST",
+      call: "Appel gratuit de 30 min",
+      privacy: "Confidentialité",
       copyright: "Tous droits réservés.",
       backTop: "Retour en haut",
     },

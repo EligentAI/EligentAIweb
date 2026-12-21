@@ -7,10 +7,10 @@ import type { MetadataRoute } from "next";
  */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Eligent AI: AI Services & Agents",
+    name: "Eligent AI | Websites, Mobile Apps, AI & Digital Marketing",
     short_name: "Eligent AI",
     description:
-      "Eligent AI builds production AI systems, AI agents, and automation for businesses.",
+      "Explore client projects, live AI demos and digital marketing services from Eligent AI.",
     start_url: "/",
     display: "browser",
     background_color: "#04040A",

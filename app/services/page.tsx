@@ -87,25 +87,30 @@ export default function ServicesPage() {
                   </div>
                 </div>
                 <div className="divide-y divide-[var(--color-border)]">
-                  {group.services.map((service, index) => (
-                    <details key={service.id} open={index === 0} className="group">
-                      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-syne text-lg font-semibold tracking-tight group-first:pt-0 sm:text-xl [&::-webkit-details-marker]:hidden">
-                        {service.title}
-                        <Plus size={21} className="shrink-0 group-open:rotate-45 motion-safe:transition-transform" style={{ color: group.accent }} />
-                      </summary>
-                      <div className="max-w-prose pb-6">
-                        <p className="text-[15px] leading-7 text-[var(--color-text-secondary)]">{service.description}</p>
-                        <Link
-                          href={`/?service=${service.id}#project-enquiry`}
-                          aria-label={`Enquire about ${service.title}`}
-                          className="mt-4 inline-flex items-center gap-2 text-sm font-semibold hover:underline hover:underline-offset-4"
-                          style={{ color: group.accent }}
-                        >
-                          Enquire about this service <ArrowRight size={16} />
-                        </Link>
-                      </div>
-                    </details>
-                  ))}
+                  {group.services.map((service, index) => {
+                    // Both direct footer destinations must be visible on first render,
+                    // before the browser follows the fragment and React hydrates.
+                    const linked = service.id === "websites" || service.id === "mobile-apps";
+                    return (
+                      <details key={service.id} open={index === 0 || linked} className="group">
+                        <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-syne text-lg font-semibold tracking-tight group-first:pt-0 sm:text-xl [&::-webkit-details-marker]:hidden">
+                          {service.title}
+                          <Plus size={21} className="shrink-0 group-open:rotate-45 motion-safe:transition-transform" style={{ color: group.accent }} />
+                        </summary>
+                        <div id={linked ? service.id : undefined} className="max-w-prose scroll-mt-40 pb-6">
+                          <p className="text-[15px] leading-7 text-[var(--color-text-secondary)]">{service.description}</p>
+                          <Link
+                            href={`/?service=${service.id}#project-enquiry`}
+                            aria-label={`Enquire about ${service.title}`}
+                            className="mt-4 inline-flex items-center gap-2 text-sm font-semibold hover:underline hover:underline-offset-4"
+                            style={{ color: group.accent }}
+                          >
+                            Enquire about this service <ArrowRight size={16} />
+                          </Link>
+                        </div>
+                      </details>
+                    );
+                  })}
                 </div>
               </section>
             ))}

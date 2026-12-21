@@ -6,6 +6,7 @@ export const serviceGroups = [
     accent: "var(--color-mint-text)",
     example: "A clinic can answer questions after hours, offer available slots and send each booking request to staff for confirmation.",
     links: [
+      { label: "Preview WhatsApp AI for clinics", href: "/#whatsapp-ai" },
       { label: "Try the AI Front Desk", href: "/#projects" },
       { label: "Explore the AI demos", href: "/work#ai-demos" },
     ],
@@ -14,7 +15,7 @@ export const serviceGroups = [
         id: "ai-receptionist",
         title: "AI receptionists & WhatsApp",
         projectType: "AI Receptionist",
-        description: "Add a website receptionist that answers from your business information, checks your calendar and hands requests to staff. WhatsApp reception is available for early-access enquiries.",
+        description: "Our website receptionist answers questions and checks your calendar. Our WhatsApp AI Receptionist is in development for clinics, with salon support planned for a later release.",
       },
       {
         id: "customer-support",
