@@ -11,6 +11,7 @@ export const translations: Record<Locale, Record<string, any>> = {
     nav: {
       home: "Home",
       services: "Services",
+      development: "Development",
       marketing: "Marketing",
       work: "Our Work",
       caseStudies: "Case Studies",
@@ -314,6 +315,7 @@ export const translations: Record<Locale, Record<string, any>> = {
     nav: {
       home: "Inicio",
       services: "Servicios",
+      development: "Desarrollo",
       marketing: "Marketing",
       work: "Proyectos",
       caseStudies: "Casos de Uso",
@@ -617,6 +619,7 @@ export const translations: Record<Locale, Record<string, any>> = {
     nav: {
       home: "Accueil",
       services: "Services",
+      development: "Développement",
       marketing: "Marketing",
       work: "Projets",
       caseStudies: "Études de Cas",

@@ -29,6 +29,7 @@ export default function Navigation() {
 
   const links = [
     { label: t.nav.services, href: "/services", section: "services" },
+    { label: t.nav.development, href: "/development" },
     { label: t.nav.marketing, href: "/marketing" },
     { label: t.nav.work, href: "/work", section: "case-studies" },
     { label: "WhatsApp AI", href: homePath + "#whatsapp-ai", section: "whatsapp-ai" },
@@ -80,7 +81,7 @@ export default function Navigation() {
     return (
       <NavLink key={href} href={href} onClick={() => setOpen(null)}
         aria-current={current ? "page" : highlighted && href.includes("#") ? "location" : undefined}
-        className={`flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-3 text-sm font-medium transition-colors hover:text-[var(--color-mint-text)] min-[1100px]:px-2.5 min-[1100px]:py-2 min-[1100px]:text-[13px] xl:px-3.5 ${highlighted ? "bg-[var(--color-mint-dim)] text-[var(--color-mint-text)]" : "text-[var(--color-text-secondary)]"}`}>
+        className={`flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-3 text-sm font-medium transition-colors hover:text-[var(--color-mint-text)] min-[1100px]:px-2 min-[1100px]:py-2 min-[1100px]:text-[13px] xl:px-3.5 ${highlighted ? "bg-[var(--color-mint-dim)] text-[var(--color-mint-text)]" : "text-[var(--color-text-secondary)]"}`}>
         {section === "whatsapp-ai" && <FaWhatsapp size={16} className="text-[var(--color-mint-text)]" aria-hidden />}
         {label}
       </NavLink>

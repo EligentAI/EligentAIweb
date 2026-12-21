@@ -26,7 +26,7 @@ export const serviceGroups = [
       {
         id: "ai-agents",
         title: "Custom AI agents & knowledge assistants",
-        projectType: "AI Chatbot / Copilot",
+        projectType: "AI Agent / Chatbot / Copilot",
         description: "Give your team an assistant that searches internal documents, cites sources and carries out approved tasks in your existing tools.",
       },
       {
@@ -50,6 +50,7 @@ export const serviceGroups = [
     accent: "var(--color-blue)",
     example: "Urban Wash customers can browse 17 car care services before signing in. For DEEPMAT AAGREH, we built a WordPress site with a project gallery and product catalogue.",
     links: [
+      { label: "Explore website & app development", href: "/development" },
       { label: "Urban Wash case study", href: "/work/urban-wash" },
       { label: "Deepmat Aagreh case study", href: "/work/deepmat-aagreh" },
     ],

@@ -91,8 +91,8 @@ export default function Footer() {
           </div>
 
           <LinkGroup title={t.nav.services} links={[
-            { label: f.websites, href: "/services#websites" },
-            { label: f.apps, href: "/services#mobile-apps" },
+            { label: f.websites, href: "/development#websites" },
+            { label: f.apps, href: "/development#mobile-apps" },
             { label: f.automation, href: "/services#ai-automation" },
             { label: f.marketing, href: "/marketing" },
             { label: f.flagship, href: "/#whatsapp-ai", featured: true },
