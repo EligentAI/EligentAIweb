@@ -91,7 +91,10 @@ export const serviceGroups = [
     summary: "Reach customers through search, social media and ads, then track what leads to sales.",
     accent: "var(--color-purple)",
     example: "For a local service business, we can connect a Google search ad to a booking page and track which enquiries turn into appointments.",
-    links: [{ label: "Book a free strategy call", href: "https://calendly.com/shadabkhaantab/30min" }],
+    links: [
+      { label: "Explore digital marketing", href: "/marketing" },
+      { label: "Book a free strategy call", href: "https://calendly.com/shadabkhaantab/30min" },
+    ],
     services: [
       {
         id: "seo",

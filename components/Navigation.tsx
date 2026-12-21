@@ -26,6 +26,7 @@ export default function Navigation() {
   const navLinks = [
     { label: t.nav.home, href: "#home" },
     { label: t.nav.services, href: "/services", route: true as const },
+    { label: t.nav.marketing, href: "/marketing", route: true as const },
     { label: t.nav.work, href: "/work", route: true as const },
     { label: t.nav.caseStudies, href: "#case-studies" },
     { label: t.nav.technology, href: "#technology" },
@@ -100,12 +101,12 @@ export default function Navigation() {
             </Link>
 
             {/* Desktop Nav links */}
-            <div className="hidden lg:flex items-center gap-1">
+            <div className="hidden min-[1160px]:flex items-center gap-1">
               {navLinks.map((link) => {
                 const isActive = link.route
                   ? pathname === link.href || pathname.startsWith(link.href + "/")
                   : onHome && activeSection === link.href.slice(1);
-                const className = "relative whitespace-nowrap px-2 xl:px-3.5 py-2 text-[13px] font-medium rounded-lg transition-all duration-300";
+                const className = "relative whitespace-nowrap px-2 xl:px-3 py-2 text-[13px] font-medium rounded-lg transition-all duration-300";
                 const style = { color: isActive ? "var(--color-mint-text)" : "var(--color-text-secondary)" };
                 const content = (
                   <>
@@ -141,7 +142,7 @@ export default function Navigation() {
             </div>
 
             {/* Right controls */}
-            <div className="hidden lg:flex items-center gap-2">
+            <div className="hidden min-[1160px]:flex items-center gap-2">
 
               {/* Theme toggle */}
               <button
@@ -218,7 +219,7 @@ export default function Navigation() {
             </div>
 
             {/* Mobile controls */}
-            <div className="lg:hidden flex items-center gap-2">
+            <div className="min-[1160px]:hidden flex items-center gap-2">
               <button
                 onClick={toggleTheme}
                 aria-label={isLight ? "Switch to dark mode" : "Switch to light mode"}
@@ -258,7 +259,7 @@ export default function Navigation() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-x-0 top-[72px] z-40 max-h-[calc(100dvh-72px)] overflow-y-auto lg:hidden"
+            className="fixed inset-x-0 top-[72px] z-40 max-h-[calc(100dvh-72px)] overflow-y-auto min-[1160px]:hidden"
             style={{
               background: "var(--color-surface)",
               borderBottom: "1px solid var(--color-border)",

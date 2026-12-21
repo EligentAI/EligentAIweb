@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: `${SITE}/services`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE}/marketing`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE}/work`, changeFrequency: "monthly", priority: 0.9 },
     ...clientProjects.map(({ slug }) => ({
       url: `${SITE}/work/${slug}`,
