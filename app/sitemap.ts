@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/blog";
+import { clientProjects } from "@/lib/work";
 
 const SITE = "https://eligentai.com";
 
@@ -12,6 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   return [
+    { url: `${SITE}/work`, changeFrequency: "monthly", priority: 0.9 },
+    ...clientProjects.map(({ slug }) => ({
+      url: `${SITE}/work/${slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     {
       url: SITE,
       lastModified: new Date(),

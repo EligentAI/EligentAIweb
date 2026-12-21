@@ -22,12 +22,11 @@ export default function Navigation() {
   const pathname = usePathname();
   const router = useRouter();
   const onHome = pathname === "/";
-  const onBlog = pathname?.startsWith("/blog");
 
   const navLinks = [
     { label: t.nav.home, href: "#home" },
     { label: t.nav.services, href: "#services" },
-    { label: t.nav.projects, href: "#projects" },
+    { label: t.nav.work, href: "/work", route: true as const },
     { label: t.nav.caseStudies, href: "#case-studies" },
     { label: t.nav.technology, href: "#technology" },
     { label: t.nav.about, href: "#about" },
@@ -63,12 +62,8 @@ export default function Navigation() {
     return () => document.removeEventListener("mousedown", handler);
   }, []);
 
-  const handleNavClick = (href: string, isRoute?: boolean) => {
+  const handleNavClick = (href: string) => {
     setMobileOpen(false);
-    if (isRoute || href.startsWith("/")) {
-      router.push(href);
-      return;
-    }
     const id = href.replace("#", "");
     if (!onHome) {
       router.push("/" + href);
@@ -107,17 +102,13 @@ export default function Navigation() {
             {/* Desktop Nav links */}
             <div className="hidden lg:flex items-center gap-1">
               {navLinks.map((link) => {
-                const isRoute = "route" in link && link.route;
-                const isActive = isRoute
-                  ? onBlog
-                  : onHome && activeSection === link.href.replace("#", "");
-                return (
-                  <button
-                    key={link.href}
-                    onClick={() => handleNavClick(link.href, isRoute)}
-                    className="relative px-3.5 py-2 text-[13px] font-medium rounded-lg transition-all duration-300"
-                    style={{ color: isActive ? "#16A34A" : "var(--color-text-secondary)" }}
-                  >
+                const isActive = link.route
+                  ? pathname === link.href || pathname.startsWith(link.href + "/")
+                  : onHome && activeSection === link.href.slice(1);
+                const className = "relative whitespace-nowrap px-2 xl:px-3.5 py-2 text-[13px] font-medium rounded-lg transition-all duration-300";
+                const style = { color: isActive ? "var(--color-mint-text)" : "var(--color-text-secondary)" };
+                const content = (
+                  <>
                     {isActive && (
                       <motion.div
                         layoutId="nav-indicator"
@@ -127,6 +118,23 @@ export default function Navigation() {
                       />
                     )}
                     <span className="relative z-10">{link.label}</span>
+                  </>
+                );
+                if (link.route) {
+                  return (
+                    <Link key={link.href} href={link.href} className={className} style={style} aria-current={isActive ? "page" : undefined}>
+                      {content}
+                    </Link>
+                  );
+                }
+                return (
+                  <button
+                    key={link.href}
+                    onClick={() => handleNavClick(link.href)}
+                    className={className}
+                    style={style}
+                  >
+                    {content}
                   </button>
                 );
               })}
@@ -213,6 +221,7 @@ export default function Navigation() {
             <div className="lg:hidden flex items-center gap-2">
               <button
                 onClick={toggleTheme}
+                aria-label={isLight ? "Switch to dark mode" : "Switch to light mode"}
                 className="w-9 h-9 flex items-center justify-center rounded-lg transition-all"
                 style={{
                   background: "var(--color-input-bg)",
@@ -224,6 +233,8 @@ export default function Navigation() {
               </button>
               <button
                 onClick={() => setMobileOpen(!mobileOpen)}
+                aria-label="Navigation menu"
+                aria-expanded={mobileOpen}
                 className="w-9 h-9 flex items-center justify-center rounded-lg transition-all"
                 style={{
                   background: "var(--color-input-bg)",
@@ -247,7 +258,7 @@ export default function Navigation() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-x-0 top-[72px] z-40 lg:hidden"
+            className="fixed inset-x-0 top-[72px] z-40 max-h-[calc(100dvh-72px)] overflow-y-auto lg:hidden"
             style={{
               background: "var(--color-surface)",
               borderBottom: "1px solid var(--color-border)",
@@ -256,14 +267,21 @@ export default function Navigation() {
           >
             <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col gap-1">
               {navLinks.map((link, i) => {
-                const isRoute = "route" in link && link.route;
+                if (link.route) {
+                  return (
+                    <Link key={link.href} href={link.href} onClick={() => setMobileOpen(false)}
+                      className="px-4 py-3 text-[14px] text-[var(--color-text-secondary)]">
+                      {link.label}
+                    </Link>
+                  );
+                }
                 return (
                   <motion.button
                     key={link.href}
                     initial={{ opacity: 0, x: -12 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: i * 0.04 }}
-                    onClick={() => handleNavClick(link.href, isRoute)}
+                    onClick={() => handleNavClick(link.href)}
                     className="text-left px-4 py-3 text-[14px] rounded-lg transition-all"
                     style={{ color: "var(--color-text-secondary)" }}
                   >

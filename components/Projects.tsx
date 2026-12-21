@@ -5,15 +5,7 @@ import { Database, MessageCircle, BarChart2, FileSearch, Shield, FileText, Exter
 import { useLanguage } from "@/lib/language-provider";
 import { translations } from "@/lib/translations";
 import FrontDeskDemo from "@/components/FrontDeskDemo";
-
-const FRONTDESK_URL = "https://himcity-hospital.vercel.app/";
-const SUPPORT_URL = "https://eligentai-support.vercel.app/";
-const PROJECT1_URL = "https://aibizanalyst.streamlit.app/";
-const PROJECT2_URL = "https://intelopsai.streamlit.app/";
-const FRONTDESK_IMG = "/front-desk-screenshot.jpg";
-const SUPPORT_IMG = "/support-ai-screenshot.png";
-const PROJECT1_IMG = "/ai-analyst-screenshot.png";
-const PROJECT2_IMG = "/opspilot-screenshot.png";
+import { aiDemos } from "@/lib/ai-demos";
 
 const frontdeskStack = ["Python", "FastAPI", "LangGraph", "RAG", "OpenAI API", "PostgreSQL", "Next.js", "Telegram API"];
 const supportStack = ["Python", "LangGraph", "OpenAI API", "FastAPI", "Next.js", "PostgreSQL", "RAG"];
@@ -48,58 +40,49 @@ export default function Projects() {
 
   const projects = [
     {
-      id: "ai-front-desk",
-      title: "AI Front Desk",
+      ...aiDemos.frontDesk,
       flagship: true,
       demo: true,
       icons: frontdeskIcons,
       stack: frontdeskStack,
       accent: "#06B6D4",
       border: "#164E63",
-      url: FRONTDESK_URL,
-      img: FRONTDESK_IMG,
       btnBg: "#083344",
       btnBorder: "#0E7490",
       btnColor: "#22D3EE",
     },
     {
-      id: "eligent-support",
-      title: "EligentAI Support",
+      ...aiDemos.support,
+      demo: false,
       flagship: false,
       icons: supportIcons,
       stack: supportStack,
       accent: "#A855F7",
       border: "#581C87",
-      url: SUPPORT_URL,
-      img: SUPPORT_IMG,
       btnBg: "#3B0764",
       btnBorder: "#7E22CE",
       btnColor: "#C084FC",
     },
     {
-      id: "ai-analyst",
-      title: "AI Analyst",
+      ...aiDemos.analyst,
+      demo: false,
       flagship: false,
       icons: project1icons,
       stack: project1stack,
       accent: "#16A34A",
       border: "#14532D",
-      url: PROJECT1_URL,
-      img: PROJECT1_IMG,
       btnBg: "#052e16",
       btnBorder: "#15803D",
       btnColor: "#16A34A",
     },
     {
-      id: "opspilot",
-      title: "IntelOps AI",
+      ...aiDemos.knowledge,
+      demo: false,
       flagship: false,
       icons: project2icons,
       stack: project2stack,
       accent: "#4D6EFF",
       border: "#1E3A8A",
-      url: PROJECT2_URL,
-      img: PROJECT2_IMG,
       btnBg: "#172554",
       btnBorder: "#3B82F6",
       btnColor: "#7B9FFF",

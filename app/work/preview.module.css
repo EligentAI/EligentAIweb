@@ -1,0 +1,74 @@
+.stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  container-type: inline-size;
+  aspect-ratio: 1.74;
+  background: linear-gradient(132deg, #ffe0af 0%, #ffae72 36%, #df6d36 71%, #90391b);
+}
+
+.stage[data-project="deepmat-aagreh"] {
+  background: linear-gradient(132deg, #e8f9de 0%, #99cdc1 38%, #448e8b 73%, #1e5665);
+}
+
+.stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(147deg, transparent 42%, #fff2 42%, transparent 65%),
+    linear-gradient(147deg, transparent 60%, #fff2 60%, transparent 90%);
+}
+
+.laptop {
+  position: absolute;
+  width: 74%;
+  top: 10%;
+  left: 9%;
+  background: #131417;
+  padding: 1.22% 1.1% 1.65%;
+  border-radius: 1.7cqw 1.7cqw 0 0;
+  box-shadow: 0 0 0 0.17cqw #a7a8ad, 1cqw 3cqw 5cqw #1a0d004a;
+}
+
+.laptop::after {
+  content: "";
+  position: absolute;
+  left: -8%;
+  top: 100%;
+  width: 116%;
+  height: 1.9cqw;
+  border-radius: 0 0 4cqw 4cqw / 0 0 1.6cqw 1.6cqw;
+  background:
+    linear-gradient(to bottom, transparent 30%, #15161ba3),
+    linear-gradient(90deg, #7c8086, #e7e8ed 2%, #a0a2ac 6%, #d7dce0 42%, #92959b 43% 57%, #d7dce0 58%, #aaaeb7 95%, #eee);
+  box-shadow: 0 1cqw 1cqw #120d0c55;
+}
+
+.phone {
+  position: absolute;
+  width: 18.5%;
+  bottom: 6%;
+  right: 6%;
+  padding: 0.72%;
+  background: #111216;
+  border-radius: 2.6cqw;
+  box-shadow: 0 0 0 0.2cqw #aeb1b6, 0 0 0 0.38cqw #3c3a3a, 0 2cqw 3cqw #160c0459;
+}
+
+/* Keep the browser scrollbar outside the device screen. */
+.stage img {
+  width: 100%;
+  object-fit: cover;
+  object-position: left top;
+}
+
+.laptop img {
+  aspect-ratio: 1250 / 712;
+  border-radius: 0.6cqw;
+}
+
+.phone img {
+  aspect-ratio: 360 / 812;
+  border-radius: 2cqw;
+}
